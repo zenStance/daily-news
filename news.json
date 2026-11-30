@@ -1,114 +1,202 @@
 {
-  "edition": "2026-11-29",
-  "updated_at": "2026-11-29T09:54:56.650050+08:00",
-  "window_start": "2026-11-28T09:54:41.017778+08:00",
-  "window_end": "2026-11-29T09:54:41.017778+08:00",
+  "edition": "2026-11-30",
+  "updated_at": "2026-11-30T10:31:44.609068+08:00",
+  "window_start": "2026-11-29T10:31:26.151337+08:00",
+  "window_end": "2026-11-30T10:31:26.151337+08:00",
   "articles": [
     {
-      "id": "1c90f5c168f8e1ba",
+      "id": "b3f1a52cc813b046",
       "category": "international",
-      "title": "加州洛杉磯近海發生規模5.0地震 機場窗戶震碎餘震不斷",
-      "summary": "美國加州洛杉磯曼哈頓海灘外海28日發生規模5.0極淺層地震，隨後發生至少50起餘震。洛杉磯國際機場部分窗戶震碎、天花板掉落，有客機被迫中止降落。目前消防局已啟動應變，暫無重大災損或人員傷亡通報。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261129000893-260408?ctrack=pc_main_alert_p03",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-11-29/656/20261129000904.jpg",
-      "published_at": "2026-11-29T09:18:35+08:00",
+      "title": "荷莫茲海峽局勢緊張 第三艘油輪遭水雷攻擊爆炸",
+      "summary": "伊朗革命衛隊表示，第三艘油輪在荷莫茲海峽南部航道觸碰水雷後爆炸並遭棄船。儘管該航道曾被美方宣稱安全，但近期海事安全事件頻傳，航運風險持續升高。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108553240-17949333922026-11-17t163422z_8978460_rc2spoab868l_rtrmadp_0_iran-crisis-tanker.jpeg?v=1794934694&w=1920&h=1080",
+      "published_at": "2026-11-30T10:18:03+08:00",
       "rank": 1
     },
     {
-      "id": "6841c3155671ce54",
+      "id": "ac2eece960354a45",
       "category": "international",
-      "title": "緬甸軍方發動空襲釀30死 婚禮現場遭轟炸含5童喪生",
-      "summary": "緬甸軍方28日發動3起空襲，造成至少30人死亡。其中東北部莫別一場婚禮遭轟炸，導致21人死亡，包含5名兒童；西部若開邦市場亦遇襲。此波攻擊發生在國際法院裁定緬甸犯下種族滅絕罪後，平民持續面臨戰火威脅。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261129/3280326.htm",
-      "image_url": "https://cdn2.ettoday.net/images/8888/e8888038.jpg",
-      "published_at": "2026-11-29T08:20:00+08:00",
+      "title": "西班牙大選變天 極右派有望首度進入中央政府",
+      "summary": "西班牙國會大選結束，現任總理桑傑士承認敗選。保守派人民黨與極右派民聲黨取得過半席次，極右派有望自佛朗哥獨裁政權結束後，首度進入中央政府執政。",
+      "source": "Yahoo 奇摩新聞",
+      "url": "https://tw.news.yahoo.com/%E5%85%A8%E7%90%83%E5%A4%A7%E9%A0%AD%E6%A2%9D-%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8%E6%8A%95%E7%A5%A8%E7%B5%90%E6%9D%9F-%E6%A5%B5%E5%8F%B3%E6%B4%BE%E6%9C%89%E6%9C%9B%E7%B4%8450%E5%B9%B4%E4%BE%86%E9%A6%96%E5%BA%A6%E5%85%A5%E9%96%A3-%E9%8F%A1%E6%96%B0%E8%81%9E-020149151.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/b911b843ac2e9eb1c9dc0ea0d09275a6818d9ede933af46963d09b5693332af0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmnews_tw_258%2F440477c8f0b5d77b929dc00f14b349af",
+      "published_at": "2026-11-30T10:01:49+08:00",
       "rank": 2
     },
     {
-      "id": "8a67f20b6eb4251a",
+      "id": "475c0f745d076303",
       "category": "taiwan",
-      "title": "2026九合一選舉落幕 民進黨版圖擴大至3都7縣",
-      "summary": "2026九合一選舉結果出爐，民進黨成功翻轉臺中市，並奪下新竹縣、彰化縣、嘉義市、宜蘭縣與雲林縣，執政版圖從「2都3縣」增至「3都7縣」。學者分析，國民黨雖守住雙北，但臺中失守及民眾黨席次增加，將考驗藍軍後續整合與2028佈局智慧。",
+      "title": "雲林縣長選戰驗票爭議 投開票所選票一度短少",
+      "summary": "雲林縣長選舉差距僅173票，法院查封選票時傳出部分名冊與近2000張選票一度失蹤。中選會主委游盈隆回應可能是行政作業疏失，目前仍待法院重新計票釐清結果。",
       "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261129000676-260407?ctrack=pc_main_alert_p01",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-11-29/656/20261129000677.jpg",
-      "published_at": "2026-11-29T08:18:36+08:00",
+      "url": "https://www.chinatimes.com/realtimenews/20261130001647-260407?ctrack=pc_main_alert_p01",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-11-19/656/A07A00_P_06_01.jpg",
+      "published_at": "2026-11-30T10:19:23+08:00",
       "rank": 1
     },
     {
-      "id": "2b8a2196270b72e3",
+      "id": "1d2e3aa1c13d066d",
       "category": "taiwan",
-      "title": "核能公投案跨越門檻透過 經濟部：堅守三大原則審慎作業",
-      "summary": "全國性公投第22案投票結果揭曉，同意票突破734萬票，跨越法定門檻。經濟部對此表示尊重，並重申未來核能政策將持續在「核安無虞」、「核廢有解」及「社會共識」三大原則下，依據專業與科學審慎進行相關作業。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3280238",
-      "image_url": "https://cdn2.ettoday.net/images/9037/e9037026.jpg",
-      "published_at": "2026-11-28T21:46:00+08:00",
+      "title": "臺中市長選戰藍天變綠地 鍾沛君分析策略失利",
+      "summary": "臺中市長選舉由民進黨何欣純勝出。國民黨議員鍾沛君分析，江啟臣選戰策略過於保守，未能有效轉化盧秀燕滿意度，加上中央承諾大型建設資源，成功爭取中間選民支援。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261130000891-260407?ctrack=pc_main_alert_p06",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-11-30/656/20261130000892.jpg",
+      "published_at": "2026-11-30T07:47:55+08:00",
       "rank": 2
     },
     {
-      "id": "2603fb681353c359",
-      "category": "finance",
-      "title": "輝達財報優於預期 轉向嚴格審核雲端客戶財務擔保",
-      "summary": "輝達2027財年第三季營收年增103%，表現優於預期。公司宣佈將調整策略，不再無條件為客戶墊付基礎建設費用，未來將嚴格評估雲端廠商的財務狀況，此舉反映電力與土建瓶頸正拖累AI算力擴張，市場對後續晶片出貨轉趨保守。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261129000014-260410?ctrack=pc_main_recmd_p15",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-11-26/656/20261126004173.jpg",
-      "published_at": "2026-11-29T09:00:30+08:00",
-      "rank": 1
-    },
-    {
-      "id": "fbb8bd1d362006a5",
-      "category": "finance",
-      "title": "九合一選後版圖變動 牽動財劃法與能源等四大財經議題",
-      "summary": "九合一選舉落幕，藍綠縣市版圖挪移，後續將牽動財劃法分配、水庫光電政策、普發現金預算及跨縣市重大建設等四大財經議題。地方政府財政自主空間與中央政策協調，將成為未來觀察重點。",
+      "id": "0971b7da563b765e",
+      "category": "us",
+      "title": "川普稱黃仁勳將推新晶片 Blackwell恐面臨過時",
+      "summary": "美國總統川普表示，輝達執行長黃仁勳即將推出兩款比Blackwell更先進的AI晶片，並強調美國需保護黃仁勳這位關鍵人才，以維持AI領域的領先地位。",
       "source": "聯合新聞網",
-      "url": "https://udn.com/vote2026/story/125076/9908428",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=/t3/2026/11/20/35537571.jpg&M=1&s=Y&x=105&y=0&sw=1142&sh=761",
-      "published_at": "2026-11-29T02:21:19+08:00",
-      "rank": 2
-    },
-    {
-      "id": "419ecf7ed442e99a",
-      "category": "technology",
-      "title": "殲-35A飛抵珠海航展 將首次以實機靜態展示",
-      "summary": "解放軍隱形戰機殲-35A於28日飛抵珠海，將在第十六屆中國國際航空航天博覽會中，首次以實機進入館內進行靜態展示。該機型具備匿蹤與多用途作戰能力，是解放軍隱形作戰體系的重要組成部分。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261128/3279917.htm",
-      "image_url": "https://cdn2.ettoday.net/images/9037/e9037210.jpg",
-      "published_at": "2026-11-28T13:31:00+08:00",
+      "url": "https://udn.com/news/story/6811/9910008",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/30/35566304.jpg&M=1&s=Y&x=0&y=0&sw=1188&sh=792&exp=3600",
+      "published_at": "2026-11-30T09:24:15+08:00",
       "rank": 1
     },
     {
-      "id": "41cdf904ebd560e3",
-      "category": "technology",
-      "title": "蘋果AI使用新規曝光 複雜指令恐需付費解鎖額度",
-      "summary": "蘋果預計在iOS 27.3等系統版本中，針對Apple Intelligence與Siri AI實施使用限制。未來使用者每日享有免費Token額度，若指令複雜度高或超過上限，則需訂閱iCloud+方案以擴充使用次數，AI免費時代恐將結束。",
+      "id": "f3036021b2d0969d",
+      "category": "us",
+      "title": "美國黑五線上消費額創新高 實體店客流量下滑",
+      "summary": "美國黑色星期五線上銷售額達131億美元，年增11%創歷史新高。然而受通膨壓力與惡劣天氣影響，實體店客流量下降2.9%，顯示消費者購物習慣持續轉向網路。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261130000037-260408?ctrack=pc_main_recmd_p13",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-11-29/656/20261129003040.jpg",
+      "published_at": "2026-11-30T10:02:49+08:00",
+      "rank": 2
+    },
+    {
+      "id": "b148517f055f0161",
+      "category": "stocks",
+      "title": "臺股選後首交易日強彈 狂飆逾千點重返4萬點",
+      "summary": "受美股科技股反彈激勵，臺股選後首日開高走高，盤中大漲逾1100點，重新站上40000點大關。臺積電領軍權值股上漲，市場關注後續外資買盤與AI產業動向。",
       "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261129/3279761.htm",
-      "image_url": "https://cdn2.ettoday.net/images/8922/e8922686.jpg",
-      "published_at": "2026-11-29T07:00:00+08:00",
+      "url": "https://finance.ettoday.net/news/3280714",
+      "image_url": "https://cdn2.ettoday.net/images/5581/e5581187.jpg",
+      "published_at": "2026-11-30T09:03:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "088e6e4efce2ce19",
+      "category": "stocks",
+      "title": "臺股挑戰5萬點 專家：需觀察外資與AI資本支出",
+      "summary": "專家指出臺股雖反彈，但4萬點以上套牢賣壓沉重。後市能否挑戰5萬點，取決於外資回補力道、聯準會利率政策，以及美國雲端巨頭是否維持AI資本支出計畫。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://finance.ettoday.net/news/3280682",
+      "image_url": "https://cdn2.ettoday.net/images/9038/e9038716.jpg",
+      "published_at": "2026-11-30T07:35:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "548b03817efd6945",
+      "category": "finance",
+      "title": "美國聯合富達銀行倒閉 遭接管資產近2000億",
+      "summary": "美國聯合富達銀行因營運不健全遭監管機構接管，涉及資產約59億美元，為近兩年最大銀行倒閉案。客戶存款將由第一公民銀行承接，保障存戶權益。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://finance.ettoday.net/news/3280548",
+      "image_url": "https://cdn2.ettoday.net/images/9038/e9038462.jpg",
+      "published_at": "2026-11-29T15:48:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "6009f575959f95be",
+      "category": "finance",
+      "title": "日本央行示警 2027年核心通膨恐突破3%",
+      "summary": "日本央行總裁植田和男表示，受AI需求、油價及日圓貶值影響，日本核心通膨率在2027財年結束前可能超過3%，為13年來首度達成通膨目標後的新挑戰。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108243978-1766106767166-gettyimages-2247129723-JAPAN_BOJ.jpeg?v=1766106864&w=1920&h=1080",
+      "published_at": "2026-11-30T09:37:13+08:00",
+      "rank": 2
+    },
+    {
+      "id": "69e342a68244bf16",
+      "category": "china",
+      "title": "中國11月製造業PMI 49.4 連續兩月收縮",
+      "summary": "中國11月製造業PMI為49.4，連續兩個月處於收縮區間。受內需疲弱與生產成本高昂影響，儘管高技術製造業表現較佳，整體經濟復甦動能仍顯不足。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108294060-1776701454240-gettyimages-2236714582-115_20250611-chine-usines-0135.jpeg?v=1776701505&w=1920&h=1080",
+      "published_at": "2026-11-30T09:39:12+08:00",
+      "rank": 1
+    },
+    {
+      "id": "8ba71eaaef3a2525",
+      "category": "china",
+      "title": "金正恩應習近平邀請 即將以國賓身分訪中",
+      "summary": "中朝同步宣佈北韓領導人金正恩將應習近平邀請訪中。外界分析此行可能與北韓核武問題及對美談判戰略有關，時機點選在G20峰會前夕，備受國際關注。",
+      "source": "Yahoo 奇摩新聞",
+      "url": "https://tw.news.yahoo.com/%E9%87%91%E6%AD%A3%E6%81%A9%E6%87%89%E7%BF%92%E8%BF%91%E5%B9%B3%E9%82%80%E8%AB%8B%E5%8D%B3%E5%B0%87%E8%A8%AA%E4%B8%AD-%E6%99%82%E9%96%93%E9%BB%9E%E5%BC%95%E9%97%9C%E6%B3%A8-021040496.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/7c543898c4f80c8326b08ec77763703ac0a345e9adf86fd72940a425e25ad4fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnownews.com%2F51ca4d347ed56f4f16720db88f4271c6_up.jpg",
+      "published_at": "2026-11-30T10:10:40+08:00",
+      "rank": 2
+    },
+    {
+      "id": "373dadc992e70193",
+      "category": "technology",
+      "title": "AI成資安雙面刃 幣安遭駭揭露新型威脅",
+      "summary": "幣安近期遭駭，創辦人趙長鵬指出駭客利用AI加速程式碼分析與社交工程攻擊。幣安已調整防禦策略，並呼籲產業建立跨業聯防機制，以應對AI時代的資安挑戰。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7240/9910133",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/30/35566473.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
+      "published_at": "2026-11-30T10:13:05+08:00",
+      "rank": 1
+    },
+    {
+      "id": "b8bc6637e012ab07",
+      "category": "technology",
+      "title": "X推出青少年保護模式 家長可監控互動與時間",
+      "summary": "社群平臺X推出家長監護功能，13至17歲帳號預設啟用保護模式，限制敏感內容與廣告。家長可設定使用上限及追蹤者審核，但無法讀取私人對話內容。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://ai.ettoday.net/news/3280711",
+      "image_url": "https://cdn2.ettoday.net/images/8399/e8399098.jpg",
+      "published_at": "2026-11-30T09:06:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "21d7fa49df06b310",
+      "category": "design",
+      "title": "「洋流」視覺設計師感性發聲 預告將推全新符號",
+      "summary": "沈伯洋選戰主視覺「洋流」設計師許家綸發聲，表示選戰雖未全勝，但已成功連結理念相同者。他承諾將持續精進，並預告未來將推出全新設計符號，延續選戰帶來的影響力。",
+      "source": "Yahoo 奇摩新聞",
+      "url": "https://tw.news.yahoo.com/%E6%B4%8B%E6%B5%81-%E5%8A%A9%E6%B0%91%E9%80%B2%E9%BB%A8%E7%BF%BB%E8%BD%896%E7%B8%A3%E5%B8%82-%E8%A8%AD%E8%A8%88%E5%B8%AB%E6%84%9F%E6%80%A7%E7%99%BC%E8%81%B2-%E6%88%91%E5%80%91%E5%B7%B2%E6%89%BE%E5%88%B0%E5%BD%BC%E6%AD%A4-022100002.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/787a896a0c76ac9e887092a8fa245f896e5f9a2d8640d6e21e9f0955ee0b32e3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fsetn.com.tw%2F5c48d36f79334586e090ad28a92695f0.jpg",
+      "published_at": "2026-11-30T10:21:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "103d91131d9bf1fb",
+      "category": "design",
+      "title": "現代Custo二度小改款亮相 匯入27吋連體螢幕",
+      "summary": "北京現代發表二度小改款Custo，外觀換上晶石矩陣水箱護罩，內裝升級27吋4K連體螢幕與零重力座椅，針對家庭多人乘載需求進行細節最佳化，提升整體乘坐質感。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://speed.ettoday.net/news/3280488",
+      "image_url": "https://cdn2.ettoday.net/images/9038/e9038356.png",
+      "published_at": "2026-11-30T09:03:00+08:00",
       "rank": 2
     }
   ],
   "source_status": [
     {
       "source": "Yahoo 奇摩新聞",
-      "verified_candidates": 3
+      "verified_candidates": 9
     },
     {
       "source": "聯合新聞網",
-      "verified_candidates": 10
+      "verified_candidates": 11
     },
     {
       "source": "ETtoday 新聞雲",
-      "verified_candidates": 20
+      "verified_candidates": 16
     },
     {
       "source": "中時新聞網",
-      "verified_candidates": 6
+      "verified_candidates": 8
     },
     {
       "source": "CNN",
@@ -116,7 +204,7 @@
     },
     {
       "source": "CNBC",
-      "verified_candidates": 6
+      "verified_candidates": 8
     }
   ]
 }
