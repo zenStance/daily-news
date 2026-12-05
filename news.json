@@ -1,183 +1,183 @@
 {
-  "edition": "2026-12-04",
-  "updated_at": "2026-12-04T18:34:04.929259+08:00",
-  "window_start": "2026-12-03T18:33:34.430256+08:00",
-  "window_end": "2026-12-04T18:33:34.430256+08:00",
+  "edition": "2026-12-05",
+  "updated_at": "2026-12-05T10:48:11.686460+08:00",
+  "window_start": "2026-12-04T10:47:51.538725+08:00",
+  "window_end": "2026-12-05T10:47:51.538725+08:00",
   "articles": [
     {
-      "id": "b5cb9e72733ff0d5",
+      "id": "0508f41237dfb605",
       "category": "international",
-      "title": "香港蔡天鳳碎屍案宣判 前夫三父子謀殺罪成立判終身監禁",
-      "summary": "震驚香港的蔡天鳳碎屍案，高等法院陪審團裁定死者前夫鄺港智、前公公鄺球及前大伯鄺港傑謀殺罪成立，法官判處三人終身監禁。法官指出本案手段殘忍，鄺球為幕後主謀，兩名兒子則從旁協助。",
+      "title": "大陸瀋海高速隧道車輛起火 26人受困、22人已無生命跡象",
+      "summary": "4日深夜，大陸福建省瀋海高速吉坑隧道發生重型半掛曳引車起火事故，導致後方車輛與人員受困。搜救人員發現26名受困者，其中22人已無生命跡象，另有4人送醫救治，詳細事故原因仍待調查。",
       "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261204002859-260404?ctrack=pc_main_alert_p02",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-04/1600/20261204002880.png",
-      "published_at": "2026-12-04T14:09:22+08:00",
+      "url": "https://www.chinatimes.com/realtimenews/20261205001279-260409?ctrack=pc_main_alert_p02",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-05/1600/20261205001308.jpg",
+      "published_at": "2026-12-05T10:05:45+08:00",
       "rank": 1
     },
     {
-      "id": "fdabc4d0a0f9a252",
+      "id": "786125236b6ad7e7",
       "category": "international",
-      "title": "南韓前總統尹錫悅戒嚴案二審改判 刑期減至23年",
-      "summary": "南韓前總統尹錫悅因2024年宣佈緊急戒嚴，並共謀派遣無人機激怒北韓以製造戒嚴藉口，遭以一般利敵罪起訴。首爾高等法院二審將其刑期由30年減為23年，其他涉案官員刑期亦獲減免。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261204/3283505.htm",
-      "image_url": "https://cdn2.ettoday.net/images/8018/e8018419.jpg",
-      "published_at": "2026-12-04T17:15:00+08:00",
+      "title": "俄羅斯加里寧格勒成北約熱點 俄方指控歐盟密謀封鎖與併吞",
+      "summary": "俄羅斯國防部指控英法等歐洲國家密謀封鎖並併吞加里寧格勒，以迫使俄國在烏克蘭衝突中讓步。儘管英法否認相關通話紀錄真實性，但此舉使該戰略要地再度成為北約與俄國間的緊張焦點。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564430-1796382128853-gettyimages-2307294376-AFP_D99V2BW.jpeg?v=1796382174&w=1920&h=1080",
+      "published_at": "2026-12-04T18:57:47+08:00",
       "rank": 2
     },
     {
-      "id": "b7c217b60a01f278",
+      "id": "e96bb423825cd289",
       "category": "taiwan",
-      "title": "臺中一中清寒資優生突癱瘓 各界愛心湧入募得2400萬",
-      "summary": "臺中一中賴姓學生因小腦出血術後癱瘓，急需醫療費用。光德國中發起募款，短短一天內獲全國善心人士捐贈2400萬元，達成目標並停止募款。校方承諾善款將專款專用，用於後續醫療與復健。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/6898/9919638",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35581015.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-      "published_at": "2026-12-04T10:31:28+08:00",
+      "title": "臺鐵區間車扯斷電車線 臺南善化至永康雙線不通",
+      "summary": "臺鐵3005次區間快車5日上午行經臺南路段時，扯斷約100公尺電車線，導致善化至永康間雙線中斷。臺鐵已成立一級應變中心搶修，並啟動公路接駁服務，受影響旅客人數尚在統計中。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261205001391-260405?ctrack=pc_main_alert_p01",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-05/1600/20261205001399.jpg",
+      "published_at": "2026-12-05T10:37:59+08:00",
       "rank": 1
     },
     {
-      "id": "edda2ffd666f29d6",
+      "id": "833ed46e7dd09016",
       "category": "taiwan",
-      "title": "臺中第三家好市多地點確定 盧秀燕：落腳臺中精機舊址",
-      "summary": "臺中市長盧秀燕證實，臺中第三家好市多確定落腳於臺中精機舊址，該案已獲中央與市府審查透過。盧秀燕表示，隨著臺中發展，未來不排除持續推動第四、五家分店，以滿足市民採購需求。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/7325/9919535",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35580876.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
-      "published_at": "2026-12-04T09:50:13+08:00",
-      "rank": 2
-    },
-    {
-      "id": "bed7310409789a0a",
-      "category": "us",
-      "title": "川普態度鬆動 稱共和黨可調查黃仁勳並保留撤回支援權利",
-      "summary": "美國總統川普雖曾力挺輝達執行長黃仁勳，但面對國會對其婚外情及晶片走私案的嚴厲質詢，川普表示共和黨議員可毫無顧忌地進行調查，並稱若有新資訊浮現，他保留撤回支援的權利。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/125066/9919382",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35580576.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-      "published_at": "2026-12-04T08:03:56+08:00",
-      "rank": 1
-    },
-    {
-      "id": "69b85d1feb2418b0",
-      "category": "us",
-      "title": "普林斯頓大學中國籍博士生遭拘留 聯邦法官下令釋放",
-      "summary": "普林斯頓大學中國籍博士生Eva Yi Xie遭美國移民與海關執法局（ICE）拘留，聯邦法官認定政府未進行個案拘留評估，且無證據顯示其有潛逃風險或構成威脅，下令立即釋放並禁止再次逮捕。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%81%AF%E9%82%A6%E6%B3%95%E5%AE%98%E4%B8%8B%E4%BB%A4%E9%87%8B%E6%94%BE%E8%A2%ABice%E6%8B%98%E7%95%99%E7%9A%84%E4%B8%AD%E5%9C%8B%E7%B1%8D%E5%8D%9A%E5%A3%AB%E7%94%9F-101200186.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/7828b0e8020b0cddfc647735e6aaa09b07f55b05cad013d0a9c14a3a651e5a83/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fwww_dw_com_641%2Fff357e8fa3a652610529c640b9d3521c.jpg_up.jpg",
-      "published_at": "2026-12-04T18:12:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "b414ec80bc2d1abc",
-      "category": "stocks",
-      "title": "臺股開高走低重挫逾千點 三大原因引爆市場賣壓",
-      "summary": "臺股今（4）日開高走低，終場大跌1079點。下跌主因包括OpenAI營收不如預期、川普對輝達國安調查態度轉變，以及國內融資餘額短線快速增加，加劇籌碼波動，導致權值股走弱，資金轉進資安股。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261204002776-260410?ctrack=pc_main_alert_p03",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-04/1600/20261204002786.jpg",
-      "published_at": "2026-12-04T13:34:28+08:00",
-      "rank": 1
-    },
-    {
-      "id": "e1ff17550f15f113",
-      "category": "stocks",
-      "title": "重量級ETF季度調整出爐 0050、0056成分股異動",
-      "summary": "臺灣指數公司公佈富時羅素系列指數季度調整，元大臺灣50（0050）與富邦臺50（006208）成分股一進一出，納入臺塑並刪除京元電子；元大高股息（0056）則進行五進五出調整，變動將於12月21日生效。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/123006/9920733",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35576171.png&M=1&s=Y&x=0&y=0&sw=1232&sh=821&exp=3600",
-      "published_at": "2026-12-04T17:13:07+08:00",
-      "rank": 2
-    },
-    {
-      "id": "bfaf5e82aea83df0",
-      "category": "finance",
-      "title": "臺積電獲準赴日投資578億元 入股Sony合資子公司",
-      "summary": "經濟部投審司核准臺積電斥資2820億日圓（約578億臺幣），與Sony在日本成立合資公司AVSM，專注於下一代影像感測器研發與製造。此案為企業正常佈局，旨在鞏固雙方合作關係並搶攻AI影像感測市場。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261204003720-260410?ctrack=pc_main_recmd_p05",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-04/1600/20261204003721.jpg",
-      "published_at": "2026-12-04T18:22:48+08:00",
-      "rank": 1
-    },
-    {
-      "id": "1c805864f6617e15",
-      "category": "finance",
-      "title": "印度央行升息50個基點 超出市場預期以抑制通膨",
-      "summary": "印度儲備銀行（RBI）宣佈升息50個基點，將基準利率調升至6%，高於市場預期。央行指出通膨壓力已趨於廣泛，預計未來三季通膨率將維持在6%以上，並暗示未來仍有升息空間以穩定物價。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108564272-1796349223298-gettyimages-2298413943-AFP_D2FY7DT.jpeg?v=1796349246&w=1920&h=1080",
-      "published_at": "2026-12-04T12:39:32+08:00",
-      "rank": 2
-    },
-    {
-      "id": "9e4ceafab5c64474",
-      "category": "china",
-      "title": "GTA6遊戲場景現青天白日旗 大陸玩家舉報引發稽核收緊",
-      "summary": "現象級遊戲《俠盜獵車手6》因場景出現中華民國國旗，遭大陸玩家舉報涉臺錯誤標識。大陸主流視聽平臺如抖音、B站隨即收緊相關遊戲直播與內容審核，儘管該遊戲在大陸並無官方銷售管道。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/7332/9920389",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35582308.jpg&M=1&s=Y&x=30&y=0&sw=1002&sh=668&exp=3600",
-      "published_at": "2026-12-04T15:01:21+08:00",
-      "rank": 1
-    },
-    {
-      "id": "cfce46c4e2119d69",
-      "category": "china",
-      "title": "中國高爾夫球場遭大規模關閉 官方未說明具體原因",
-      "summary": "中國各地高爾夫球場近期陸續接獲政府命令強制關閉，規模為歷年之最。由於高爾夫常被視為西方精英文化，且近年官方加強反腐調查，外界推測與土地使用及政治因素有關，預計將影響數千個就業機會。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108560546-1796023052671-IMG_5148.jpg?v=1796095575&w=1920&h=1080",
-      "published_at": "2026-12-04T13:17:33+08:00",
-      "rank": 2
-    },
-    {
-      "id": "b4f1e4aac77259e6",
-      "category": "technology",
-      "title": "輝達晶片遭指用於訓練伊朗衛星AI 恐涉攻擊美軍基地",
-      "summary": "據報導，輝達A800晶片被用於訓練中國製造並售予伊朗的衛星AI，該衛星隨後被用於鎖定美軍基地。輝達回應稱該晶片為舊款產品，且銷售時符合當時出口管制規定，但此事件引發美國國會對技術外流的強烈質疑。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108563033-1796253531135-gettyimages-2149356945-ChineseTodayCHINA-JILIN-CHANGCHUN-SATELLITE-OPTICAL_DEVICE-RD_CN.jpeg?v=1796253630&w=1920&h=1080",
-      "published_at": "2026-12-03T19:00:01+08:00",
-      "rank": 1
-    },
-    {
-      "id": "82f8d9943809bf1c",
-      "category": "technology",
-      "title": "新冠變異株PJ.2.1現蹤 臺灣檢出首例境外移入",
-      "summary": "疾管署宣佈檢出國內首例PJ.2.1新冠變異株，個案為自印尼入境的男性。該變異株在全球傳播速度快，但目前無證據顯示會增加疾病嚴重度，現行疫苗與抗病毒藥物仍具效力，疾管署將持續監測。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E6%96%B0%E5%86%A0%E8%AE%8A%E7%95%B0%E6%A0%AApj-2-1%E7%8F%BE%E8%B9%A4-%E5%8F%B0%E7%81%A3%E9%A6%96%E4%BE%8B-%E8%87%AA%E5%8D%B0%E5%B0%BC%E5%85%A5%E5%A2%83%E7%A2%BA%E8%A8%BA-065203506.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/db09b8636b0e1c4d9b2c7a29a1960fff5cb18ee12bdb3c26e0821316f452424e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fgotv_ctitv_com_tw_678%2F365f3c9e9c21a0b70eb170fb044a5643.png",
-      "published_at": "2026-12-04T14:52:03+08:00",
-      "rank": 2
-    },
-    {
-      "id": "f3a861d10d0f2d53",
-      "category": "design",
-      "title": "「白霧時光」進駐高雄鹽埕圖書館 打造開放式閱讀餐飲空間",
-      "summary": "路易莎集團旗下品牌「白霧時光」進駐高雄鹽埕圖書館，採開放式空間設計，結合烘焙區與雙吧檯，並設定挑高階梯式座位，將閱讀、聊天與餐飲體驗融合，提供消費者更自由的休憩場域。",
+      "title": "國民黨敗選檢討聲浪起 鄭麗文續任主席引發黨內憂慮",
+      "summary": "國民黨九合一選舉失利，黨內要求主席鄭麗文負責的聲浪不斷，但因缺乏接班人選，鄭麗文獲中常委力保續任。黨內重量級人士憂心若不調整路線，恐影響2028年大選選情。",
       "source": "ETtoday 新聞雲",
-      "url": "https://travel.ettoday.net/article/3283550.htm",
-      "image_url": "https://cdn2.ettoday.net/images/9046/e9046003.jpg",
-      "published_at": "2026-12-04T16:25:00+08:00",
+      "url": "https://www.ettoday.net/news/20261205/3283684.htm",
+      "image_url": "https://cdn2.ettoday.net/images/8953/e8953027.jpg",
+      "published_at": "2026-12-05T09:00:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "ae02abaed30a414e",
+      "category": "us",
+      "title": "輝達執行長黃仁勳深陷醜聞 延遲提交財報並面臨國會調查",
+      "summary": "輝達執行長黃仁勳因與客戶高層婚外情及晶片出口管制疑慮，遭國會密集調查。公司宣佈延遲提交10-Q季度報告，並坦承內部控制存在缺失，正重新檢視臺灣產品出貨流程。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108565065-1796422729930-gettyimages-2308121663-090a3139_ltnucw7h.jpeg?v=1796422804&w=1920&h=1080",
+      "published_at": "2026-12-05T05:50:39+08:00",
       "rank": 1
     },
     {
-      "id": "bdce5096ef014288",
+      "id": "2b2f3434a7574e9b",
+      "category": "us",
+      "title": "前川普顧問波頓遭判刑 六個月監禁並罰款225萬美元",
+      "summary": "前白宮國家安全顧問波頓因離職後非法保留高度機密國防資訊，並用於撰寫回憶錄，遭法院判處六個月監禁及225萬美元罰款，並喪失聯邦退休金與醫療保障。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564541-1796391899999-gettyimages-2308240543-_s014492_3s7nezyz.jpeg?v=1796391922&w=1920&h=1080",
+      "published_at": "2026-12-05T00:16:08+08:00",
+      "rank": 2
+    },
+    {
+      "id": "b548e4daddcab4ca",
+      "category": "stocks",
+      "title": "輝達遲交財報股價重挫 美股全面收黑臺積電ADR受累",
+      "summary": "輝達因延遲提交季度報告，股價大跌逾7%，拖累美股全面收黑，費城半導體指數重挫6%。臺積電ADR同步下跌4.69%，臺指期夜盤則小幅翻紅。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://finance.ettoday.net/news/3283728",
+      "image_url": "https://cdn2.ettoday.net/images/9044/e9044984.jpg",
+      "published_at": "2026-12-05T06:15:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "152660ccc7cdf890",
+      "category": "stocks",
+      "title": "臺股周線二連紅回防4萬點 關注黃仁勳聽證與預算協商",
+      "summary": "臺股本週反彈至4萬點關卡，周線上漲4.2%。投顧分析，市場評價面具修復空間，但輝達聽證會及美國政府預算協商等不確定因素，仍可能導致盤勢波動。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://finance.ettoday.net/news/3283703",
+      "image_url": "https://cdn2.ettoday.net/images/9044/e9044982.jpg",
+      "published_at": "2026-12-05T06:05:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "4f6c611a15f47f20",
+      "category": "finance",
+      "title": "機構預測中國2027年經濟工作 擴大內需仍為首要任務",
+      "summary": "機構分析指出，中共中央經濟工作會議將延續積極財政與寬鬆貨幣政策，擴大內需仍是2027年首要任務。預估全年經濟成長率約在4.2%至4.8%之間，政策將聚焦提振消費與重大戰略投資。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20261204/3283435.htm",
+      "image_url": "https://cdn2.ettoday.net/images/8642/e8642941.jpg",
+      "published_at": "2026-12-04T13:19:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "c5b577cffd93c9f9",
+      "category": "finance",
+      "title": "半導體赴美投資享豁免 經濟部爭取供應鏈納入關稅清單",
+      "summary": "經濟部長龔明鑫表示，半導體業赴美投資可享產能2.5倍豁免，政府正與美方協商，爭取將相關供應鏈納入豁免清單，並適用最低稅率優惠。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7240/9921294",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/27/35560719.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-05T02:33:20+08:00",
+      "rank": 2
+    },
+    {
+      "id": "e0bfd15dd2b4df9e",
+      "category": "china",
+      "title": "巴黎拍賣會撤拍 3件春秋青銅器無條件歸還中國",
+      "summary": "中國國家文物局與公安部合作，確認巴黎拍賣會中3件春秋時期青銅器為非法盜掘贓物。經交涉，賣方同意將文物永久、無條件歸還中國，目前已移交駐法大使館。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261205000042-260408?ctrack=pc_main_recmd_p13",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-04/1600/20261204004319.jpg",
+      "published_at": "2026-12-05T09:47:37+08:00",
+      "rank": 1
+    },
+    {
+      "id": "1886b9498b2559ca",
+      "category": "china",
+      "title": "湖南24歲女直播主遇害 嫌犯疑為財物闖空門行兇",
+      "summary": "湖南長沙一名24歲女直播主遭人闖入租屋處殺害。警方已逮捕一名30歲嫌犯，初步調查顯示雙方無私人糾紛，疑為嫌犯為謀取財物而攀爬窗戶行兇。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20261204/3283663.htm",
+      "image_url": "https://cdn2.ettoday.net/images/9046/e9046339.jpg",
+      "published_at": "2026-12-04T20:10:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "2eddc64b2781d7d6",
+      "category": "technology",
+      "title": "技嘉捲入輝達機櫃外流疑雲 美國新規嚴控算力輸出",
+      "summary": "技嘉科技遭指AI伺服器機櫃外流至中國，公司澄清為樣品機且符合出口規定。此案凸顯美國BIS新規生效，管制基調轉向算力穿透審查，嚴格限制高階晶片算力流向中國。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261205000012-260410?ctrack=pc_main_recmd_p16",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-03/1600/20261203004021.jpg",
+      "published_at": "2026-12-05T10:00:30+08:00",
+      "rank": 1
+    },
+    {
+      "id": "6be5ecb881e1050a",
+      "category": "technology",
+      "title": "比特幣面臨量子運算威脅 產業加速轉型抗量子加密",
+      "summary": "美國國安局警告企業需加速轉向抗量子加密技術，引發加密貨幣市場拋售。分析指出，儘管比特幣目前未受威脅，但產業需儘速推動基礎設施升級，以應對未來量子電腦的潛在破解風險。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564988-1796418451765-108564988-1796417418140-gettyimages-2271847660-boivin-notitle260421_npLlz.jpeg?v=1796418478&w=1920&h=1080",
+      "published_at": "2026-12-05T02:42:58+08:00",
+      "rank": 2
+    },
+    {
+      "id": "0f6c2423d31afa9e",
       "category": "design",
-      "title": "手搖飲品牌「春陽茶事」規模縮減 臺北僅存一家門市",
-      "summary": "曾獲多位藝人加持的連鎖手搖飲品牌「春陽茶事」，全盛時期展店逾50家，近年因市場競爭與成本壓力，規模大幅縮減，目前全臺僅剩四家門市，臺北市更僅存一家門市營運，評價呈現兩極。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E6%9B%BE%E5%B1%95%E5%BA%97%E9%80%BE50%E5%AE%B6-%E9%99%B3%E5%BB%BA%E5%B7%9E%E6%8A%95%E8%B3%87%E5%85%A5%E8%82%A1%E9%80%99%E6%89%8B%E6%90%96%E9%A3%B2-%E5%8F%B0%E5%8C%97%E5%89%A91%E9%96%93-033400240.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/e28e8302b532db328fa93522f6fb982c01ad1532d23011e7f64a358d658d7202/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Febc.net.tw%2F4a7ae335e8eeeb6b8084d722949725a8.jpg_up.jpg",
-      "published_at": "2026-12-04T11:34:00+08:00",
+      "title": "臺新新光金控聖誕點燈 結合立體開窗設計象徵合併新格局",
+      "summary": "臺新新光金控舉辦聖誕點燈儀式，首度連線雙北八大據點。設計融入「聖誕窗臺」與「立體開窗」元素，象徵合併後開啟多元視野與拓展嶄新格局，並透過燈光營造溫馨節慶氛圍。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://finance.ettoday.net/news/3283653",
+      "image_url": "https://cdn2.ettoday.net/images/9046/e9046287.jpg",
+      "published_at": "2026-12-04T19:38:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "6e8d17e5a65f8d6d",
+      "category": "design",
+      "title": "智慧型手機螢幕與重量增加 使用者反映單手操作負擔加重",
+      "summary": "隨手機螢幕尺寸與重量提升，部分使用者反映換機後出現手腕不適與誤觸頻繁等問題。設計趨勢顯示，如何在維持高效能的同時兼顧輕量化與單手操作體驗，成為消費者關注焦點。",
+      "source": "聯合新聞網",
+      "url": "https://tech.udn.com/tech/story/123151/9890914",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2022/08/30/2/18483325.jpg&s=Y&x=0&y=0&sw=1275&sh=850&sl=W&fw=800&exp=3600",
+      "published_at": "2026-12-05T09:00:00+08:00",
       "rank": 2
     }
   ],
@@ -188,15 +188,15 @@
     },
     {
       "source": "聯合新聞網",
-      "verified_candidates": 14
+      "verified_candidates": 12
     },
     {
       "source": "ETtoday 新聞雲",
-      "verified_candidates": 9
+      "verified_candidates": 15
     },
     {
       "source": "中時新聞網",
-      "verified_candidates": 9
+      "verified_candidates": 7
     },
     {
       "source": "CNN",
@@ -204,7 +204,7 @@
     },
     {
       "source": "CNBC",
-      "verified_candidates": 10
+      "verified_candidates": 9
     }
   ]
 }
