@@ -1,198 +1,198 @@
 {
-  "edition": "2026-12-07",
-  "updated_at": "2026-12-07T10:20:05.440937+08:00",
-  "window_start": "2026-12-06T10:19:47.540389+08:00",
-  "window_end": "2026-12-07T10:19:47.540389+08:00",
+  "edition": "2026-12-08",
+  "updated_at": "2026-12-08T15:01:02.716047+08:00",
+  "window_start": "2026-12-07T14:59:59.974199+08:00",
+  "window_end": "2026-12-08T14:59:59.974199+08:00",
   "articles": [
     {
-      "id": "897b5d94a3709c40",
+      "id": "5948bb1a28dc7b6b",
       "category": "international",
-      "title": "太空軍備競賽隱憂：中國測試反衛星導彈，現代生活依賴衛星恐受威脅",
-      "summary": "華盛頓指控中國測試反衛星導彈，引發太空軍備競賽擔憂。專家指出，現代社會高度依賴衛星進行通訊、導航、金融交易及軍事行動，若太空競賽演變為軍備競賽，將對全球基礎設施與日常生活構成重大安全風險。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E6%98%9F%E7%90%83%E5%A4%A7%E6%88%B0-%E5%A4%AA%E7%A9%BA%E7%AB%B6%E8%B3%BD%E8%8B%A5%E6%BC%94%E8%AE%8A%E6%88%90%E8%BB%8D%E5%82%99%E7%AB%B6%E8%B3%BD-%E5%B0%8D%E4%BA%BA%E9%A1%9E%E6%84%8F%E5%91%B3%E8%91%97%E4%BB%80%E9%BA%BC-014356160.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/ef278c28ab434f864292a0f7c1093cca7dddcf24763100e20ceab71cd9c09f46/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_trad_chinese_tw_489%2F9070a1a7188644d4d78e87384a696d41.png",
-      "published_at": "2026-12-07T09:43:56+08:00",
-      "rank": 1
-    },
-    {
-      "id": "a18a070ccb4e480f",
-      "category": "international",
-      "title": "伊朗女性機車考照解禁，打破長期性別限制但仍須佩戴頭巾",
-      "summary": "伊朗警察首長宣佈解決法律矛盾，正式開放女性申請機車駕照，結束長期僅核發男性駕照的實務。儘管考照解禁，女性騎車上路仍須遵守嚴格服裝規範，包括必須佩戴頭巾，否則將面臨法律責任。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E4%BC%8A%E6%9C%97%E5%A5%B3%E6%80%A7%E6%A9%9F%E8%BB%8A%E8%80%83%E7%85%A7%E8%A7%A3%E7%A6%81-%E5%AE%89%E5%85%A8%E5%B8%BD%E4%B8%8B%E4%BB%8D%E9%A0%88%E6%88%B4%E9%A0%AD%E5%B7%BE-012338765.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/a259e52ce6c5ea2e08cfd4acf0714f37c0342b2f191347ccc3bcdff2cb68ca01/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fctwant_com_582%2F330253a17a64eb5bf48744c4460d4ab1.jpg_up.jpg",
-      "published_at": "2026-12-07T09:23:38+08:00",
-      "rank": 2
-    },
-    {
-      "id": "2de0fefe16f3febc",
-      "category": "taiwan",
-      "title": "北市府突襲強拆成功市場電梯，居民抗議程式瑕疵與風水考量",
-      "summary": "臺北市成功市場改建案因部分居民指電梯影響風水，市府未經充分溝通，於7日清晨派員強制拆除興建中的2座電梯。議員質疑此舉浪費公帑、工期延宕且違背無障礙精神，引發當地居民強烈抗議。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261207/3284493.htm",
-      "image_url": "https://cdn2.ettoday.net/images/9048/e9048826.jpg",
-      "published_at": "2026-12-07T09:14:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "14e455e82b78edba",
-      "category": "taiwan",
-      "title": "臺灣人壽資安風暴擴大，54萬筆保戶個資遭異常存取",
-      "summary": "臺灣人壽證實行動投保建議書系統遭駭客異常存取，約54萬筆客戶姓名、身分證字號、地址及電話等個資外洩。公司已阻斷存取並通報主管機關，提醒保戶防範冒名詐騙，並加強身分驗證與交易監控。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3284326",
-      "image_url": "https://cdn2.ettoday.net/images/8387/e8387661.png",
-      "published_at": "2026-12-06T15:26:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "82a10496565a26b8",
-      "category": "us",
-      "title": "美軍F-16荷莫茲海峽墜毀，初步調查疑遭友軍錯誤鎖定",
-      "summary": "美軍中央司令部表示，初步評估顯示一架F-16戰機4日在荷莫茲海峽附近墜毀，主因為遭另一架美軍飛機「錯誤鎖定」所致。飛行員已獲救且狀況良好，軍方正針對事件經過進行全面調查。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/124061/9924106",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/07/35587715.jpg&M=1&s=Y&x=0&y=0&sw=1266&sh=844&exp=3600",
-      "published_at": "2026-12-07T07:23:37+08:00",
-      "rank": 1
-    },
-    {
-      "id": "c06af998a93de69a",
-      "category": "us",
-      "title": "美國參議院民主黨領袖舒默宣佈，2028年將不再尋求連任",
-      "summary": "現年76歲的美國參議院民主黨領袖舒默宣佈，將於2028年任期屆滿後退休，不再尋求連任。他表示是時候交棒給新一代民主黨領袖，此舉將結束其近十年的黨內領導地位，並可能引發紐約州參議員席位的激烈初選。",
+      "title": "美副總統範斯：輝達晶片走私案凸顯國會應加強出口管制",
+      "summary": "美國副總統範斯表示，輝達執行長黃仁勳的國會聽證會顯示，國會應更致力於強化出口管制，確保先進技術不落入錯誤之手。範斯強調，政府並未對黃仁勳進行調查，呼籲大眾勿在輿論法庭中審判。",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108214972-1761076170998-gettyimages-2242438987-_kr10890_zfi1yh5s.jpeg?v=1761076262&w=1920&h=1080",
-      "published_at": "2026-12-07T01:20:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108565823-1796670170993-gettyimages-2308718353-2r1_4046_ids7jo37.jpeg?v=1796683446&w=1920&h=1080",
+      "published_at": "2026-12-08T02:49:49+08:00",
+      "rank": 1
+    },
+    {
+      "id": "03d4a69f6b1bfcb5",
+      "category": "international",
+      "title": "中國擴大太空外交：首度搭載外籍太空人進入天宮太空站",
+      "summary": "中國神舟24號任務搭載巴基斯坦太空人穆罕默德·齊尚·阿里，與中國太空人共同執行任務，成為首位進入天宮太空站的外籍太空人。專家分析，此舉展現中國作為太空強國的實力，並藉此強化與全球南方國家的外交關係。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108562161-1796184224418-gettyimages-2306748017-vcg111684803549.jpeg?v=1796184249&w=1920&h=1080",
+      "published_at": "2026-12-08T08:52:52+08:00",
       "rank": 2
     },
     {
-      "id": "cfcf62334d5bfd7b",
-      "category": "stocks",
-      "title": "輝達審查風波衝擊臺股，指數崩跌逾千點失守4萬大關",
-      "summary": "輝達因重新評估臺灣出貨產品合規性，引發市場恐慌。臺股7日開盤重挫逾千點，失守4萬點大關，臺達電、華碩、仁寶等權值股與AI供應鏈股價受壓。分析師提醒市場關注輝達多空交戰及月線保衛戰。",
+      "id": "a8cdde5d8fe6fc91",
+      "category": "taiwan",
+      "title": "何欣純團隊遭爆喬病床？裡長貼對話截圖引發社會關注",
+      "summary": "臺中市大里區一名裡長在臉書公佈與何欣純服務處主任的LINE對話截圖，內容顯示服務處協助民眾協調中國附醫加護病房床位。何欣純服務處回應，主任僅協助轉達陳情資訊，後續安排均尊重醫療專業與院方權責。",
       "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261207001230-260410?ctrack=pc_main_alert_p02",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-07/1600/20261207001235.jpg",
-      "published_at": "2026-12-07T09:02:11+08:00",
+      "url": "https://www.chinatimes.com/realtimenews/20261208001961-260407?ctrack=pc_main_hot_p04",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-08/1600/20261208001962.jpg",
+      "published_at": "2026-12-08T10:54:14+08:00",
       "rank": 1
     },
     {
-      "id": "aecdd9f7bb029988",
+      "id": "953b3d8b0f2dbe43",
+      "category": "taiwan",
+      "title": "馬英九遭指缺席投票 馬辦駁斥不實並要求媒體道歉",
+      "summary": "針對媒體報導馬英九缺席11月28日投票，馬英九基金會發宣告駁斥，強調馬英九當日親自前往投票所排隊投票，並有照片為證。馬辦批評媒體未經查證，要求更正並公開道歉，否則將採取法律行動。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261208002504-260407?ctrack=pc_main_alert_p03",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-08/1600/20261208002505.jpg",
+      "published_at": "2026-12-08T13:02:45+08:00",
+      "rank": 2
+    },
+    {
+      "id": "57f0ce2015901402",
+      "category": "us",
+      "title": "川普任命沃爾茲任白宮新聞秘書 學者：展現強硬對抗風格",
+      "summary": "川普宣佈由現任駐聯合國大使沃爾茲出任白宮新聞秘書。學者翁履中分析，沃爾茲具備軍人與國安背景，其直接風格符合川普用人偏好，顯示川普可能意圖透過沃爾茲與主流媒體進行更直接的政策辯護與對抗。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261208002873-260407?ctrack=pc_main_recmd_p15",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-08/1600/20261208002894.jpg",
+      "published_at": "2026-12-08T14:18:34+08:00",
+      "rank": 1
+    },
+    {
+      "id": "397a1958512e0a1b",
+      "category": "us",
+      "title": "美國政府面臨停擺危機 川普威脅撤軍並停止對外援助",
+      "summary": "美國聯邦政府最快於12月12日面臨停擺。川普警告，若民主黨迫使政府停擺，將撤離全球美軍並停止所有對外援助，包括烏克蘭。目前兩黨在國防與移民經費上仍有分歧，參議院正就撥款案進行程式性投票。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6813/9926211",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/08/35590604.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-08T07:42:27+08:00",
+      "rank": 2
+    },
+    {
+      "id": "c3908ddef016bb41",
       "category": "stocks",
-      "title": "美股23小時交易新制上路，臺灣投資人白天即可同步下單",
-      "summary": "美股5大交易所啟動每週5天、每天23小時交易新制，臺灣時間7日上午10時起生效。新增夜盤時段讓亞洲投資人能即時因應美股波動，不必熬夜等待開盤，但專家提醒需留意流動性與買賣價差風險。",
+      "title": "臺股收漲90點 臺積電下跌10元至2130元作收",
+      "summary": "臺股8日開低走高，加權指數終場上漲90.53點，收在38976.81點，成交量6077.08億元。臺積電下跌10元，收2130元；鴻海、聯發科與廣達則呈現上漲表現。",
       "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3284225",
-      "image_url": "https://cdn2.ettoday.net/images/7045/e7045663.jpg",
-      "published_at": "2026-12-06T12:03:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "e0c963c8ad99cc20",
-      "category": "finance",
-      "title": "中國央行：十五五時期將擴大內需，大力提振消費",
-      "summary": "中國人民銀行副行長宣昌能表示，中國將在「十五五」期間進一步擴大有效內需，將投資於物與人結合以提振消費。市場預期2027年將延續積極財政與適度寬鬆貨幣政策，全年經濟成長率預估在4.2%至4.8%區間。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3284274",
-      "image_url": "https://cdn2.ettoday.net/images/8762/e8762427.jpg",
-      "published_at": "2026-12-06T13:29:00+08:00",
+      "url": "https://finance.ettoday.net/news/3285326",
+      "image_url": "https://cdn2.ettoday.net/images/5581/e5581187.jpg",
+      "published_at": "2026-12-08T13:33:00+08:00",
       "rank": 1
     },
     {
-      "id": "5e24c574aa190b99",
-      "category": "finance",
-      "title": "科技高層竊取539萬筆機密赴中任職，檢方依營業秘密法求刑9年",
-      "summary": "宋姓科技高層為獲取高額年薪與獎金，涉嫌竊取臺灣兩家科技公司高階銅箔製程核心技術，並帶往中國任職。檢調於9月破獲此案，查扣逾539萬筆機密檔案，估計防阻逾205億元經濟損害，檢方具體求刑9年。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E5%B9%B4%E8%96%AA%E5%8D%83%E8%90%AC%E6%8C%96%E8%A7%92-%E5%8F%B0%E7%81%A3%E7%A7%91%E6%8A%80%E9%AB%98%E5%B1%A4%E5%B8%B6539%E8%90%AC%E7%AD%86%E6%A9%9F%E5%AF%86%E8%B5%B4%E4%B8%AD%E4%BB%BB%E8%81%B7-%E6%AA%A2%E6%96%B9%E6%B1%82%E5%88%919%E5%B9%B4-020200188.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/85afb8f2da7f009a5cc61a62bc5ec68df90bdd1a37d1ecebb55bf6e772f8109b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F29ba3e1b22078cc28344ebb735519295.jpg",
-      "published_at": "2026-12-07T10:02:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "f3b4f8350bc64492",
-      "category": "china",
-      "title": "中國整治軍事自媒體，嚴打AI造假與冒充退役軍人",
-      "summary": "中國大陸展開網路軍事資訊專項整治，關閉多個利用AI生成假新聞、偽造內部照片及冒充退役軍人身分的自媒體帳號。官方強調部分帳號將軍事資訊作為流量密碼，損害軍隊形象，必須依法處置。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261206/3284334.htm",
-      "image_url": "https://cdn2.ettoday.net/images/7480/e7480770.jpg",
-      "published_at": "2026-12-06T17:50:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "995135c16dd050d0",
-      "category": "china",
-      "title": "美聯合多國批評中國人權，北京反擊稱89國反對干涉內政",
-      "summary": "美國等國發表聯合宣告批評中國人權狀況，中國常駐聯合國代表團強烈反對，並宣稱已聯合89個國家發表宣告，反對以人權為藉口乾涉新疆、香港及西藏事務，強調相關事務純屬中國內政。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261206/3284330.htm",
-      "image_url": "https://cdn2.ettoday.net/images/8100/e8100915.jpg",
-      "published_at": "2026-12-06T17:08:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "7584026c236ad119",
-      "category": "technology",
-      "title": "OpenAI與Anthropic加速部署量子加密，防範未來資安威脅",
-      "summary": "OpenAI與Anthropic宣佈加速實施先進加密標準，以應對量子電腦可能帶來的資安風險。兩家公司正與美國政府合作，將關鍵系統遷移至抗量子加密標準，以保護敏感資料免受未來潛在的解密攻擊。",
+      "id": "872f3a6ec312feb8",
+      "category": "stocks",
+      "title": "美股交易邁向24/7時代 專家提醒散戶注意市場波動風險",
+      "summary": "納斯達克及紐約證交所等已擴大交易時間至每週5天、每天23小時。專家指出，市場正朝向24/7交易邁進，雖能讓投資人即時反應全球重大事件，但也增加了散戶在非傳統交易時段面臨的流動性與波動風險。",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108125174-1743618895320-OpenAI_Anth.jpg?v=1770839647&w=1920&h=1080",
-      "published_at": "2026-12-06T18:24:14+08:00",
-      "rank": 1
-    },
-    {
-      "id": "5fc874c1cecce1fa",
-      "category": "technology",
-      "title": "財經作家施昇輝重新評估配置，決定續抱0050不換股",
-      "summary": "財經作家施昇輝原考慮將手中0050換成不配息的009816以追求複利，但考量現階段已無累積資產需求，決定維持原本配置續抱0050。專家指出，市值型ETF選股與配置設計差異會影響長期績效。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3284232",
-      "image_url": "https://cdn2.ettoday.net/images/6803/e6803724.jpg",
-      "published_at": "2026-12-06T12:16:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080",
+      "published_at": "2026-12-07T20:19:31+08:00",
       "rank": 2
     },
     {
-      "id": "cca922c332c5d901",
-      "category": "design",
-      "title": "HONDA推CR-V與HR-V越野版，匯入HRC賽車技術與模擬換檔",
-      "summary": "HONDA於泰國車展發表CR-V與HR-V的HRC TrailSport越野風格車型，採用專屬外觀套件與全地形輪胎。HR-V更升級源自Prelude的S+ Shift模擬換檔功能，強化駕駛動態回饋與操作樂趣。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://speed.ettoday.net/news/3284161",
-      "image_url": "https://cdn2.ettoday.net/images/9047/e9047686.jpg",
-      "published_at": "2026-12-07T08:03:00+08:00",
+      "id": "da7938cb48799056",
+      "category": "finance",
+      "title": "中國11月進口成長創五年新高 出口成長則低於預期",
+      "summary": "中國11月進口成長41.8%，創五年來新高，出口成長則放緩至30.2%。分析指出，中國正試圖調整經濟結構，減少對外需依賴。面對明年潛在的關稅挑戰，中國官方強調將致力於穩定經濟成長。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108368535-1790560875272-gettyimages-2297315782-img_3959.jpeg?v=1796698293&w=1920&h=1080",
+      "published_at": "2026-12-08T10:50:33+08:00",
       "rank": 1
     },
     {
-      "id": "b7c1435acb7a0610",
-      "category": "design",
-      "title": "玉山金控舉辦「畫家畫玉山」活動，結合音樂元素展現藝術視野",
-      "summary": "玉山金控舉辦第4屆「畫家畫玉山」活動，吸引全球90國藝術家參賽。本屆新增音樂元素，鼓勵創作者將旋律融入繪畫，展現臺灣自然與人文之美，並透過巡迴展覽推動藝術文化與國際接軌。",
+      "id": "b1206ec11a890a28",
+      "category": "finance",
+      "title": "澳洲央行維持利率於18年高點 暫停升息以觀察經濟放緩",
+      "summary": "澳洲央行維持基準利率於4.85%，暫停今年以來的升息迴圈。央行指出，儘管通膨仍高於目標，但經濟成長已顯著放緩，且受中東衝突與AI相關需求影響，全球物價壓力持續存在，未來將維持限制性貨幣政策。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108561980-1796167903855-gettyimages-2305957853-AUSTRALIA_ECONOMY.jpeg?v=1796168081&w=1920&h=1080",
+      "published_at": "2026-12-08T11:39:10+08:00",
+      "rank": 2
+    },
+    {
+      "id": "c915b649a70493a8",
+      "category": "china",
+      "title": "中國天眼違規收費參觀 中科院問責15名相關負責人",
+      "summary": "中國科學院調查發現「中國天眼」基地違規允許遊客付費參觀，並有相關酒店違規營運。中科院已責令停止違規活動，並對包括國家天文臺領導在內的15名相關人員進行問責與處分，強調將維護科研平臺的公益性。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7332/9927073",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/08/35591977.png&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
+      "published_at": "2026-12-08T13:11:14+08:00",
+      "rank": 1
+    },
+    {
+      "id": "369197b2c4d689b6",
+      "category": "china",
+      "title": "北韓經濟成長恐放緩 物價與匯率波動持續影響民生",
+      "summary": "南韓研究機構評估，北韓今年實體經濟成長動能減弱，物價與匯率大幅波動。分析指出，除非國際油價穩定及薪資漲幅放緩，否則北韓經濟壓力在2027年恐難以迅速緩解，且受中東戰爭影響，食品價格普遍上漲。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20261208/3285107.htm",
+      "image_url": "https://cdn2.ettoday.net/images/8636/e8636175.jpg",
+      "published_at": "2026-12-08T13:27:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "c711dbcc814aa22c",
+      "category": "technology",
+      "title": "NASA羅曼太空望遠鏡首批影像曝光 展現極高解析度宇宙地圖",
+      "summary": "NASA公佈羅曼太空望遠鏡首批影像，捕捉到船底座星雲與星系間的引力拔河。該望遠鏡擁有極廣視野與紅外線成像能力，旨在繪製宇宙地圖並探索黑暗力量。NASA表示影像解析度極高，地球現有螢幕難以完整呈現。",
       "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/2026-%E7%95%AB%E5%AE%B6%E7%95%AB%E7%8E%89%E5%B1%B1-%E9%A0%92%E7%8D%8E-%E5%8C%AF%E8%81%9A%E5%85%A8%E7%90%83%E8%97%9D%E8%A1%93%E8%A6%96%E9%87%8E-%E5%85%B1%E7%B9%AA%E8%87%BA%E7%81%A3%E4%B9%8B%E7%BE%8E-020535560.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/fb1399df5588f3dd5cd83230a4d4ae151ae9dbc2dffad9db36979c4da4ea55a7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fcmmedia.com.tw%2F54a3a75e0c696b082be5430b51f7f9ec.jpg",
-      "published_at": "2026-12-07T10:05:35+08:00",
+      "url": "https://tw.news.yahoo.com/%E7%BE%85%E6%9B%BC%E5%A4%AA%E7%A9%BA%E6%9C%9B%E9%81%A0%E9%8F%A1%E9%A6%96%E6%89%B9%E5%BD%B1%E5%83%8F%E6%9B%9D%E5%85%89-nasa-%E5%9C%B0%E7%90%83%E7%84%A1%E8%9E%A2%E5%B9%95%E8%83%BD%E4%BB%A5%E5%85%A8%E8%A7%A3%E6%9E%90%E5%BA%A6%E9%A1%AF%E7%A4%BA-050344997.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/98abe13e217c0a02d2b0486405e6cdbcfb8241d55cae28bd7302e27e72a7059a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fudn.com%2F22aa89be5a3b81c4b9f436fb448f7385.jpg",
+      "published_at": "2026-12-08T13:03:44+08:00",
+      "rank": 1
+    },
+    {
+      "id": "e16b1b4ca5f34be9",
+      "category": "technology",
+      "title": "輝達晶片走私管道轉向歐洲 恐削弱中國AI競爭力",
+      "summary": "報導指出，因美國加強東南亞走私查緝，中國走私商轉向歐洲採購輝達晶片。然而歐洲管道運輸量與可靠性較低，導致高階晶片價格翻倍，且需重新組裝硬體，恐進一步削弱中國在AI競賽中的競爭力。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/125066/9927216",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/08/35592239.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-08T14:10:31+08:00",
+      "rank": 2
+    },
+    {
+      "id": "a32118eb62f0a87c",
+      "category": "design",
+      "title": "林宇晟奪臺灣金星設計獎全場大獎 實踐內文視覺轉譯核心",
+      "summary": "崑山科大校友林宇晟以《偏廢》等作品，在2026臺灣金星設計獎社會組拿下4項大獎。林宇晟強調設計核心在於整合品牌理念、文字與視覺，並將其實務經驗轉化為「內文視覺轉譯」研究，帶領學弟妹進行創作。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20261208/3285337.htm",
+      "image_url": "https://cdn2.ettoday.net/images/9050/e9050595.jpg",
+      "published_at": "2026-12-08T13:48:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "2f1738f14b4b47fe",
+      "category": "design",
+      "title": "裝修達人點破小宅收納地雷：儲藏間與汙衣櫃不可省",
+      "summary": "裝修達人武哥指出小宅裝修常見後悔決定，包括客廳大理石牆與拼花地板。他建議小宅應優先規劃深度足夠的儲藏間與玄關汙衣櫃，避免雜物堆積餐桌，並建議安裝全戶除濕機以節省空間與維護成本。",
+      "source": "聯合新聞網",
+      "url": "https://house.udn.com/house/story/123589/9926405",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/09/35500357.jpg&M=1&x=&y=&sw=&sh=&sl=W&fw=800&exp=3600",
+      "published_at": "2026-12-08T09:49:45+08:00",
       "rank": 2
     }
   ],
   "source_status": [
     {
       "source": "Yahoo 奇摩新聞",
-      "verified_candidates": 8
+      "verified_candidates": 7
     },
     {
       "source": "聯合新聞網",
-      "verified_candidates": 9
+      "verified_candidates": 10
     },
     {
       "source": "ETtoday 新聞雲",
-      "verified_candidates": 21
+      "verified_candidates": 11
     },
     {
       "source": "中時新聞網",
@@ -204,7 +204,7 @@
     },
     {
       "source": "CNBC",
-      "verified_candidates": 6
+      "verified_candidates": 18
     }
   ]
 }
