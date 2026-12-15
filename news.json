@@ -1,202 +1,202 @@
 {
-  "edition": "2026-12-14",
-  "updated_at": "2026-12-14T17:25:05.552195+08:00",
-  "window_start": "2026-12-13T17:24:39.302070+08:00",
-  "window_end": "2026-12-14T17:24:39.302070+08:00",
+  "edition": "2026-12-15",
+  "updated_at": "2026-12-15T23:20:09.287616+08:00",
+  "window_start": "2026-12-14T23:18:26.536631+08:00",
+  "window_end": "2026-12-15T23:18:26.536631+08:00",
   "articles": [
     {
-      "id": "6b65846bf91c951d",
+      "id": "74282a5929ddf22c",
       "category": "international",
-      "title": "五角大廈公佈第9批UFO檔案，黃海上空驚現「神秘六芒星」影像",
-      "summary": "美國五角大廈公佈第9批不明飛行物（UFO）檔案，其中2025年美軍感測器在黃海上空拍到「六芒星」形狀對比區域的15秒影片最受關注。由於目擊地點多位於太平洋戰略要衝，引發外界對解放軍測試先進軍事科技的揣測。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261214/3288567.htm",
-      "image_url": "https://cdn2.ettoday.net/images/9058/e9058439.jpg",
-      "published_at": "2026-12-14T16:48:00+08:00",
+      "title": "抗衡美國影響力 巴西、加拿大、墨西哥擬組三邊合作機制",
+      "summary": "為應對川普政府的關稅壓力與外交政策，巴西、加拿大與墨西哥計畫成立三邊合作機制，針對貿易與組織犯罪議題進行協調。三國領袖於G20峰會期間會晤，此舉凸顯美洲主要經濟體對美國主導地位的擔憂與反制意圖。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004688-260408?ctrack=pc_main_recmd_p11",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-15/1600/20261215004689.jpg",
+      "published_at": "2026-12-15T22:03:48+08:00",
       "rank": 1
     },
     {
-      "id": "1e085c74d6a9ea06",
+      "id": "f48943c1b321618b",
       "category": "international",
-      "title": "中國甘肅發生規模5.8強震，造成61人罹難、習近平指示全力搜救",
-      "summary": "中國甘肅省白銀市會寧縣14日清晨發生規模5.8極淺層地震，造成甘肅與寧夏共61人罹難、121人受傷。正在美國出席G20峰會的習近平指示全力搜救並安置災民，確保災區民眾能溫暖過冬，目前現場搜救工作已基本結束。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E7%94%98%E8%82%85%E5%9C%B0%E9%9C%87%E5%A2%9E%E8%87%B361%E6%AD%BB121%E5%82%B7-%E7%BF%92%E8%BF%91%E5%B9%B3%E7%99%BC%E8%81%B2-%E5%85%A8%E5%8A%9B%E6%90%9C%E6%95%91-084300963.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/bbe1becae164f99f9322deae5ba58cbf15239a42b7bb20d215d1b6d7da53f2e2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Febc.net.tw%2F25c3464ec339913d909953b8930348f9.jpg_up.jpg",
-      "published_at": "2026-12-14T16:43:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "40f3c29dfa323867",
-      "category": "taiwan",
-      "title": "沈富雄預言2028總統大選，盧秀燕出線機率高達90％",
-      "summary": "前立委沈富雄分析2028總統大選國民黨佈局，認為臺中市長盧秀燕出線機率高達90％。他指出，相較於其他黨內要角皆有職位束縛，盧秀燕因無職位反而擁有更多靈活空間，若能展現石破天驚的作為，將極具勝算。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261213003010-260407?ctrack=pc_main_hot_p06",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-13/1600/20261213003012.jpg",
-      "published_at": "2026-12-13T23:44:48+08:00",
-      "rank": 1
-    },
-    {
-      "id": "3a5dd77d6d7024b3",
-      "category": "taiwan",
-      "title": "內閣改組傳聞不斷，民進黨團：尊重賴清德人事規劃",
-      "summary": "針對九合一選舉後內閣改組傳聞，傳高雄市長陳其邁有望接任閣揆，鄭麗君轉任駐美代表。民進黨團幹事長莊瑞雄回應，鄭麗君轉任屬傳聞，陳其邁接任閣揆雖合理但仍須尊重總統賴清德的最終人事規劃。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261214002443-260407?ctrack=pc_main_hot_p05",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-14/1600/20261214002444_20261214124538.jpg",
-      "published_at": "2026-12-14T12:46:46+08:00",
-      "rank": 2
-    },
-    {
-      "id": "44dc5f36c24fe0a5",
-      "category": "us",
-      "title": "輝達晶片走私案延燒，商務部長盧特尼克遭指控應負全責",
-      "summary": "輝達執行長黃仁勳婚外情及晶片走私共諜疑雲持續擴大，國會調查逼近川普政府。商務部長盧特尼克遭共和黨參議員提利斯指控為晶片流入中國的最終責任人，並傳出盧特尼克在作證前試圖將責任推給財政部長貝森特。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/125066/9939126",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/14/35610878.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-      "published_at": "2026-12-14T14:23:33+08:00",
-      "rank": 1
-    },
-    {
-      "id": "b2774b2673cff146",
-      "category": "us",
-      "title": "川普暗示對伊朗採取攻勢，揚言否決國防預算限制條款",
-      "summary": "美國總統川普表示，若國防預算案包含限制對伊朗軍事行動的條款，他將予以否決。川普強調美國可能採取攻勢以「徹底解決」衝突，並批評任何限制軍事能力的行為是不愛國的表現，此舉引發國會兩黨對戰爭權力的激烈爭辯。",
+      "title": "G20峰會西方領袖輪番抨擊 呼籲普亭終結俄烏戰爭",
+      "summary": "在美國舉辦的G20峰會上，英、德、義等國領袖公開批評俄羅斯總統普亭，要求其立即結束長達五年的俄烏戰爭。普亭雖以視訊方式參與並為戰爭辯護，但遭西方領袖強烈譴責，顯示國際間對俄烏衝突的立場持續對立。",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108569854-1797210219577-gettyimages-2305542874-wh_briefing_250_112026.jpeg?v=1797210358&w=1920&h=1080",
-      "published_at": "2026-12-14T11:10:30+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108570743-1797323524521-gettyimages-2309870416-0d6a9069_icipd6mm.jpeg?v=1797323670&w=1920&h=1080",
+      "published_at": "2026-12-15T17:33:45+08:00",
       "rank": 2
     },
     {
-      "id": "73d7e2e347d2230c",
-      "category": "stocks",
-      "title": "外資終止連六賣回頭買超，臺股反彈收復3.7萬點大關",
-      "summary": "受美股科技股反彈激勵，臺股14日盤中一度大漲近千點，終場上漲213點收37,028點。外資終止連六日賣超，轉為買超249億元。分析師提醒，目前多頭力道偏弱，反彈能否延續仍須觀察成交量與融資餘額是否回升。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261214003396-260410?ctrack=pc_main_alert_p01",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-14/1600/20261214003423.jpg",
-      "published_at": "2026-12-14T16:37:54+08:00",
-      "rank": 1
-    },
-    {
-      "id": "dcabadfcd7b2e5bd",
-      "category": "stocks",
-      "title": "00981A實際配息縮水近7成，百萬股民年終紅包大減",
-      "summary": "擁有103萬受益人的00981A宣佈實際配息金額為0.16元，較原先預估的0.47元大砍近66％。此舉導致整體股息紅包縮水約37.7億元，除息交易日定於12月16日，投資人需留意後續市場反應。",
+      "id": "513a064874183893",
+      "category": "taiwan",
+      "title": "橋頭臺糖住宅淪移工宿舍惹議 臺糖宣佈收回自行招租",
+      "summary": "高雄橋頭臺糖出租住宅因整棟租給仲介作為移工宿舍，引發居民反彈。臺糖宣佈移工已全數搬離，將終止與廠商契約並收回自行招租。經濟部已成立專案小組，調查招標過程是否涉及違失。",
       "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3288615",
-      "image_url": "https://cdn2.ettoday.net/images/7799/e7799762.jpg",
-      "published_at": "2026-12-14T16:46:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "a21d2df0f8e23099",
-      "category": "finance",
-      "title": "聯電股價腰斬散戶套牢，專家：股東人數暴增至118萬",
-      "summary": "聯電股價從歷史高點185.5元跌至80多元，跌幅逾55％。財經專家指出，近半年股東人數暴增32.5萬人，形成股價越跌散戶越買的現象。外資高盛則因營收動能趨緩，下修聯電獲利預估並維持中立評等。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261214003260-260410?ctrack=pc_main_headl_p01",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-14/1600/20261214003326.jpg",
-      "published_at": "2026-12-14T16:16:28+08:00",
+      "url": "https://finance.ettoday.net/news/3289331",
+      "image_url": "https://cdn2.ettoday.net/images/9046/e9046444.jpg",
+      "published_at": "2026-12-15T20:49:00+08:00",
       "rank": 1
     },
     {
-      "id": "1dbbed1c80907b1e",
-      "category": "finance",
-      "title": "臺銀澄清護盤臺積電慘賠百億，強調資料解讀錯誤",
-      "summary": "針對媒體報導臺銀護盤臺積電慘賠104億元，臺灣銀行發布宣告澄清，外界引用的券商分點交易資料僅為經紀通路委託買賣總額，非臺銀自有資金部位，並強調臺銀自有資金投資均恪遵風險控管，無鉅額虧損情事。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261214002516-260410?ctrack=pc_main_hot_p03",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-14/1600/20261214002517_20261214140204.jpg",
-      "published_at": "2026-12-14T12:58:27+08:00",
-      "rank": 2
-    },
-    {
-      "id": "eee3acbfa8736a8b",
-      "category": "china",
-      "title": "2027全球經濟八大風險，臺灣處風暴中心、中國成避風港",
-      "summary": "外媒模擬2027年全球經濟風險，點名AI泡沫化與臺海衝突為重大威脅。若AI投資崩盤，臺灣與南韓將受重創；若臺海爆發衝突，全球半導體供應鏈將斷鏈，中國則可能憑藉成熟製程晶片，在風暴中成為避風港。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261214002804-260408?ctrack=pc_main_alert_p03",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-14/1600/20261214002805.jpg",
-      "published_at": "2026-12-14T14:47:31+08:00",
-      "rank": 1
-    },
-    {
-      "id": "c3c87e5942c0e075",
-      "category": "china",
-      "title": "習近平抵美出席G20峰會，白宮降低對「習特會」期待",
-      "summary": "中國國家主席習近平抵達邁阿密出席G20峰會，將與川普進行今年第四度會晤。白宮已提前降低外界對會晤取得重大突破的期待，學者分析，受美國國內政治掣肘及雙方政策分歧影響，此次會晤空間有限。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E7%BF%92%E8%BF%91%E5%B9%B3%E6%8A%B5%E7%BE%8E%E5%87%BA%E5%B8%ADg20-%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%AA%E8%A6%AA%E8%87%AA%E6%8E%A5%E6%A9%9F-%E7%99%BD%E5%AE%AE%E7%82%BA%E4%BD%95%E9%99%8D%E4%BD%8E-%E7%BF%92%E7%89%B9%E6%9C%83-%E6%9C%9F%E5%BE%85-071619629.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/5aee248e8c3ec28f3dcd43a9c638d2c3a41c877117d7aea0986ef6999a54f6e2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fvi%2Fbbc_trad_chinese_tw_489%2F3fa1b93bb97b4d949ebdee1f87d63539.jpg_up.jpg",
-      "published_at": "2026-12-14T17:12:31+08:00",
-      "rank": 2
-    },
-    {
-      "id": "fb7c1187a931cbcd",
-      "category": "technology",
-      "title": "Meta旗下平臺全球大規模當機，官方致歉但未說明原因",
-      "summary": "Meta旗下Facebook、Instagram、WhatsApp及AI助理Muse發生全球性大規模當機，影響動態更新與訊息傳送。Meta發言人已致歉並表示正努力恢復，外媒指出此次中斷可能涉及共用的後端基礎設施。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261214003140-260405?ctrack=pc_main_alert_p06",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-14/1600/20261214003141.jpg",
-      "published_at": "2026-12-14T15:49:34+08:00",
-      "rank": 1
-    },
-    {
-      "id": "1b80499b7d9634ea",
-      "category": "technology",
-      "title": "統一超X-STORE 10明年首季開幕，首度匯入AI機械手臂",
-      "summary": "統一超宣佈第十家未來超商將於2027年第一季開幕，首度攜手工研院引進AI視覺辨識與機械手臂整合技術，實現飲品製作自動化。該店將推動「智人連動」模式，透過科技與人力協作提升營運效率。",
+      "id": "c6fcbe850eb958be",
+      "category": "taiwan",
+      "title": "臺北上海雙城論壇登場 陶晶瑩首度擔任主論壇主持人",
+      "summary": "2026臺北上海雙城論壇於16日舉行，上海副市長盧山率團訪臺。此次論壇出現新亮點，由藝人陶晶瑩擔任主論壇主持人，打破過去由官員或學者主持的慣例，雙方預計簽署時尚產業及交通經驗合作備忘錄。",
       "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/7270/9939213",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/14/35611124.jpg&M=1&s=Y&x=0&y=0&sw=1278&sh=852&exp=3600",
-      "published_at": "2026-12-14T14:57:53+08:00",
+      "url": "https://udn.com/news/story/125094/9942282",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/15/35615749.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-15T22:51:42+08:00",
       "rank": 2
     },
     {
-      "id": "53cab39ea219f5f6",
-      "category": "design",
-      "title": "CASETiFY推《哈利波特》25週年聯名，多比絨毛吊飾萌翻粉絲",
-      "summary": "為慶祝《哈利波特》電影上映25週年，CASETiFY推出全新聯名系列，包含以入學通知書為靈感的印花手機殼、霍格華茲校徽封蠟章支架，以及可拆式多比絨毛吊飾，結合魔法元素與實用電子配件設計。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://fashion.ettoday.net/news/3288430",
-      "image_url": "https://cdn2.ettoday.net/images/9058/e9058355.jpg",
-      "published_at": "2026-12-14T16:30:00+08:00",
+      "id": "313070152a6ff4c0",
+      "category": "us",
+      "title": "美中關係持續緊繃 川普與習近平於G20峰會舉行會談",
+      "summary": "G20峰會期間，美中關係成為焦點。川普與習近平進行第四次會晤，儘管雙方在貿易政策上立場鮮明，仍試圖透過對話維持穩定。市場關注兩國貿易休戰協議是否能順利延長，以及後續科技出口管制對供應鏈的影響。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108570241-1797264509044-gettyimages-2309280612-AFP_E2GR2NN.jpeg?v=1797264698&w=1920&h=1080",
+      "published_at": "2026-12-15T20:10:14+08:00",
       "rank": 1
     },
     {
-      "id": "19f75b15f9d9af9f",
-      "category": "design",
-      "title": "高鐵椅背「小蘑菇」設計揭秘，兼具轉向施力與扶手功能",
-      "summary": "針對高鐵椅背上的灰色小圓柱設計，官方揭曉其兩大用途：一是供清潔人員在終點站手動旋轉座椅時作為施力點；二是作為乘客在車廂通道移動時的支撐扶手，提升旅客行走安全與便利性。",
+      "id": "0849128df8fca12f",
+      "category": "us",
+      "title": "美國經濟成長與民生脫節 薪資成長難追通膨壓力",
+      "summary": "儘管美國GDP與企業獲利成長，但一般勞工與小企業感受不到經濟紅利。薪資成長長期落後於通膨，導致民眾購買力下降、信用卡債務增加，聯準會主席沃爾什強調，政策成效應以民生經濟為核心檢視標準。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/107091039-1658257939822-gettyimages-121837830-22065948.jpeg?v=1683201780&w=1920&h=1080",
+      "published_at": "2026-12-15T22:09:41+08:00",
+      "rank": 2
+    },
+    {
+      "id": "4133bfaf0452903d",
+      "category": "stocks",
+      "title": "美股修正尚未觸底 專家：市場情緒未達悲觀買點",
+      "summary": "美股近期賣壓沉重，標普500進入修正區間。專家分析，儘管指數下跌，但投資人看多情緒仍未完全消退，市場尚未出現足夠的悲觀訊號。建議投資人需等待市場情緒充分修正，才具備進場抄底的條件。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004602-260410?ctrack=pc_main_alert_p01",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-15/1600/20261215004603.jpg",
+      "published_at": "2026-12-15T21:08:58+08:00",
+      "rank": 1
+    },
+    {
+      "id": "9d53614efe48c4e0",
+      "category": "stocks",
+      "title": "臺指期夜盤收復3萬6千點 科技股回彈帶動市場信心",
+      "summary": "臺股15日收盤挫跌，但臺指期夜盤受美股科技股反彈激勵，重新站上3萬6000點大關。市場關注美國核心通膨資料具韌性，聯準會升息預期升溫，持續影響美股漲幅與臺股後市表現。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004762-260410?ctrack=pc_main_alert_p02",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-15/1600/20261215004766.jpg",
+      "published_at": "2026-12-15T22:37:40+08:00",
+      "rank": 2
+    },
+    {
+      "id": "b878e808f311fb82",
+      "category": "finance",
+      "title": "輸入性通膨壓力升溫 臺灣物價面臨AI與能源雙重挑戰",
+      "summary": "受美伊戰事與AI產業擴張影響，臺灣面臨新一波通膨壓力。11月CPI年增率突破2%，進口物價指數年增逾3成。專家擔憂市場形成「未來只會更貴」的預期，且外資撤離與新臺幣貶值壓力，考驗央行貨幣政策。",
       "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%90%B5%E6%A4%85%E8%83%8C-%E9%95%B7%E5%87%BA%E5%B0%8F%E8%98%91%E8%8F%87-%E9%9F%93%E5%9C%8B%E6%97%85%E5%AE%A2%E7%9B%AF%E5%8D%8A%E5%A4%A9po%E6%96%87%E5%95%8F-%E6%98%AF%E5%81%9A%E4%BB%80%E9%BA%BC%E7%94%A8%E7%9A%84-%E9%87%A3%E5%87%BA%E5%AE%98%E6%96%B9%E6%8F%AD%E7%A5%95-225859483.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/d2f9433ca991aecc8773cd3e3cdc881836de51aa3b9474df06ba461cd5041ca0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fmirrormedia.mg%2F327a43f4b49215f80df544c7d914b618.jpg",
-      "published_at": "2026-12-14T06:58:59+08:00",
+      "url": "https://tw.news.yahoo.com/%E9%A2%A8%E8%A9%95-%E9%8C%AF%E9%81%8E9%E6%9C%88%E8%AE%93%E9%80%9A%E8%86%A8%E5%A3%93%E5%8A%9B%E7%82%B8%E9%8D%8B-%E6%A5%8A%E9%87%91%E9%BE%8D12%E6%9C%88%E6%80%8E%E9%BA%BC%E8%BE%A6-012000783.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/e2627b1fc39860d3fa77c6e3d32a01863fb3d8634d8a89be5715d6dc63544bc4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fstormmediagroup.com%2F1f2576a6ba3d30ffd673a9e1f10c2353_up.jpg",
+      "published_at": "2026-12-15T09:20:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "dac1554ba7135fd5",
+      "category": "finance",
+      "title": "澳洲央行售出近半黃金儲備 轉為外幣以強化匯率幹預能力",
+      "summary": "澳洲央行宣佈售出約36噸黃金，將所得轉為外幣儲備。這是該行自1997年以來首次減持黃金，主要目的是在必要時能更靈活地幹預外匯市場，以支援澳幣匯率，應對全球市場波動。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564071-1796333370504-gettyimages-2300825651-SINGAPORE_VAULT.jpeg?v=1796333433&w=1920&h=1080",
+      "published_at": "2026-12-15T20:45:08+08:00",
+      "rank": 2
+    },
+    {
+      "id": "f300e7f4f211a073",
+      "category": "china",
+      "title": "中國民營企業核融合實驗創紀錄 持續運作逾5.5小時",
+      "summary": "中國民營企業能源奇點宣佈，其高溫超導託卡馬克裝置成功維持電漿穩定放電近5.5小時，打破日本保持23年的世界紀錄。此突破顯示民間企業在核融合技術研發能力提升，有助於降低未來商業核融合電廠成本。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004705-260408?ctrack=pc_main_recmd_p14",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-15/1600/20261215004717.jpg",
+      "published_at": "2026-12-15T22:08:35+08:00",
+      "rank": 1
+    },
+    {
+      "id": "f2755e4726b39645",
+      "category": "china",
+      "title": "賣淫母親遇害案引發熱議 揭露中國社會階層與養老困境",
+      "summary": "中國一名從事性工作的母親遭嫖客殺害，報導揭露其養大三名高學歷女兒的背景，引發社會對女兒作為及中國養老金制度不足的廣泛討論。該案凸顯普通家庭在經濟壓力下的複雜生存困境。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7332/9942256",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2025/12/12/0/33947057.jpg&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-15T22:34:54+08:00",
+      "rank": 2
+    },
+    {
+      "id": "51596f39b96d76a3",
+      "category": "technology",
+      "title": "GPT-6.3展現強大動畫製作能力 馮驥驚嘆降維打擊",
+      "summary": "OpenAI新模型GPT-6.3展現驚人實力，能透過程式操控3D軟體Blender，在53分鐘內完成動畫製作與配樂。遊戲製作人馮驥與業界人士對其自動化生成能力感到震撼，認為這將對內容創作產業產生重大影響。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20261215/3289013.htm",
+      "image_url": "https://cdn2.ettoday.net/images/9059/e9059416.gif",
+      "published_at": "2026-12-15T12:03:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "a3df554952a71943",
+      "category": "technology",
+      "title": "輝達暫停向中國交付多款合規AI晶片 商業策略重大轉向",
+      "summary": "輝達已告知中國客戶，將暫停交付四款符合美國出口管制規定的AI晶片，並取消部分出貨。此舉被視為輝達在中國市場策略的重大逆轉，主因是公司正因晶片轉運問題面臨美國兩黨的嚴格審查。",
+      "source": "Yahoo 奇摩新聞",
+      "url": "https://tw.news.yahoo.com/%E8%8B%B1%E5%81%89%E9%81%94%E6%9A%AB%E5%81%9C%E5%90%91%E4%B8%AD%E5%9C%8B%E4%BA%A4%E4%BB%98%E5%A4%9A%E6%AC%BE%E5%90%88%E8%A6%8Fai%E6%99%B6%E7%89%87-142400721.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/4b8141e3a80cfec37fb0bb982a1f7f4ec48bd716bab1ba44d698bbdbcd1795b8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fwww_dw_com_641%2Fc33d912451ce12417a75d949d7c3adc8.jpg_up.jpg",
+      "published_at": "2026-12-15T22:24:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "e3b1bec980d5dc98",
+      "category": "design",
+      "title": "lululemon推臺北限定印花 結合城市地標打造客製化運動服",
+      "summary": "運動品牌lululemon推出期間限定活動，將臺北地標、風雨意象與「TAIPEI 2026」字樣融入服裝印花。消費者可選購指定款式並進行免費燙印，打造兼具機能與城市記憶的專屬賽事紀念單品。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://fashion.ettoday.net/news/3289332",
+      "image_url": "https://cdn2.ettoday.net/images/9060/e9060647.jpg",
+      "published_at": "2026-12-15T22:39:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "bcfa6afd665910d9",
+      "category": "design",
+      "title": "歐陽靖分享日本冬季穿搭公式 建議「神級2件套」取代洋蔥式",
+      "summary": "旅日作家歐陽靖指出，日本室內外溫差極大，傳統洋蔥式穿搭在公共運輸中極為不便。她建議採用「薄長袖加羽絨外套」的2件套公式，搭配圍巾調節，能有效應對室內暖氣與室外寒冷，提升旅遊舒適度。",
+      "source": "Yahoo 奇摩新聞",
+      "url": "https://tw.news.yahoo.com/%E5%86%AC%E9%81%8A%E6%97%A5%E6%9C%AC%E5%88%A5%E7%A9%BF%E6%B4%8B%E8%94%A5%E5%BC%8F-%E6%AD%90%E9%99%BD%E9%9D%96%E8%A6%AA%E6%8E%88-%E7%A5%9E%E7%B4%9A2%E4%BB%B6%E5%A5%97-%E8%A7%A3%E6%B3%95-081323730.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/9af04be9297c4ea50d5ca4b723274b490281d19e36c0576307f0ea64594cb2ad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fftvn.com.tw%2Fb3c5ec92abf40ffd31b5cb1ee00a2fce.jpg",
+      "published_at": "2026-12-15T16:13:23+08:00",
       "rank": 2
     }
   ],
   "source_status": [
     {
       "source": "Yahoo 奇摩新聞",
-      "verified_candidates": 8
+      "verified_candidates": 13
     },
     {
       "source": "聯合新聞網",
-      "verified_candidates": 10
+      "verified_candidates": 12
     },
     {
       "source": "ETtoday 新聞雲",
-      "verified_candidates": 15
+      "verified_candidates": 10
     },
     {
       "source": "中時新聞網",
-      "verified_candidates": 8
+      "verified_candidates": 11
     },
     {
       "source": "CNN",
@@ -204,7 +204,7 @@
     },
     {
       "source": "CNBC",
-      "verified_candidates": 10
+      "verified_candidates": 12
     }
   ]
 }
