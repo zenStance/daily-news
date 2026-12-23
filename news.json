@@ -1,169 +1,202 @@
 {
-  "edition": "2026-12-22",
-  "updated_at": "2026-12-22T10:36:46.562199+08:00",
-  "window_start": "2026-12-21T10:35:20.327671+08:00",
-  "window_end": "2026-12-22T10:35:20.327671+08:00",
+  "edition": "2026-12-23",
+  "updated_at": "2026-12-23T09:07:50.018915+08:00",
+  "window_start": "2026-12-22T09:07:31.909841+08:00",
+  "window_end": "2026-12-23T09:07:31.909841+08:00",
   "articles": [
     {
-      "id": "95d31899175d06a3",
+      "id": "246c399ca6b09dc3",
       "category": "international",
-      "title": "川習四會後白宮保持沉默 美專家批外交失職",
-      "summary": "川普與習近平今年舉行四次會晤，但近期兩場會談後白宮均未發布紀要。北京率先公佈川普在臺灣及晶片出口的表態，引發美國前外交官批評華府沉默形同外交失職，讓中國主導美中關係話語權。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E7%BF%92%E5%9B%9B%E6%9C%83%E5%BE%8C%E7%99%BD%E5%AE%AE%E4%BF%9D%E6%8C%81%E6%B2%89%E9%BB%98-%E7%BE%8E%E5%B0%88%E5%AE%B6%E6%89%B9%E5%A4%96%E4%BA%A4%E5%A4%B1%E8%81%B7-%E6%8B%B1%E6%89%8B%E8%AE%93%E5%8C%97%E4%BA%AC%E6%8E%8C%E6%8F%A1%E8%A9%B1%E8%AA%9E%E6%AC%8A-021708324.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/18fd7e4926efa2aa2ff1eadb060d5d457d5393c6bb83ca49bb1dacb6aa45c28d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fctwant_com_582%2Fd8fecf0432e34d87b6e671232507ff17.jpg_up.jpg",
-      "published_at": "2026-12-22T10:17:08+08:00",
+      "title": "美國會透過AI晶片出口管制法案 川普簽署與否陷兩難",
+      "summary": "美國國會透過《出口管制現代化法案》，將限制中國取得高階AI晶片及半導體裝置。總統川普對簽署法案持保留態度，擔憂影響美國晶片產業，若否決則可能面臨國會推翻，此舉亦牽動臺積電及全球供應鏈。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20261223/3293256.htm",
+      "image_url": "https://cdn2.ettoday.net/images/8929/e8929213.jpg",
+      "published_at": "2026-12-23T08:04:00+08:00",
       "rank": 1
     },
     {
-      "id": "198a59b917e5b26e",
+      "id": "41f365da9340f77b",
       "category": "international",
-      "title": "陸生赴日人數銳減 日本大學經營面臨兩極化衝擊",
-      "summary": "受中日關係緊張影響，今年6至9月新入境日本的中國留學生人數年減近三成，9月單月降幅更達36.3%。專家指出，高度依賴陸生的日本大學將面臨經營危機，且衝擊可能呈現兩極化發展。",
-      "source": "聯合新聞網",
-      "url": "https://vip.udn.com/vip/story/122872/9951180",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=/photo/t3/2026/12/20/35628818.jpg&M=1&s=Y&x=33&y=267&sw=1040&sh=693&exp=3600&w=1280",
-      "published_at": "2026-12-22T08:00:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "b63980e1549cf23d",
-      "category": "taiwan",
-      "title": "國軍上將人事異動 鄭榮豐接軍備副部長、黃志偉掌空軍",
-      "summary": "國軍上將人事大幅調整，軍備副部長鐘樹明、空軍司令鄭榮豐及副參謀總長執行官黃志偉任滿兩年將異動。鄭榮豐將接任軍備副部長，黃志偉接掌空軍司令，副參謀總長李天龍則晉升二級上將，相關人事案待總統拍板。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261222001596-260417?ctrack=pc_main_alert_p02",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-22/1600/20261222001615.jpg",
-      "published_at": "2026-12-22T09:47:36+08:00",
-      "rank": 1
-    },
-    {
-      "id": "8f6119fb03e4a22b",
-      "category": "taiwan",
-      "title": "奧美總監公審臺電測量員引眾怒 公司發宣告致歉",
-      "summary": "臺灣奧美廣告公司總監因在社群平臺公審臺電協力廠商測量員，遭網友起底並出征。奧美發布宣告對造成困擾深感遺憾，強調同仁言論不代表公司立場，並澄清未承攬選舉相關規劃，網友則紛紛支援受害者提告。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261221004461-260407?ctrack=pc_main_donate_p03",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-21/1600/20261221004471.jpg",
-      "published_at": "2026-12-21T22:39:18+08:00",
-      "rank": 2
-    },
-    {
-      "id": "aca9b58274cc2323",
-      "category": "us",
-      "title": "美眾院透過晶片出口管制法案 輝達醜聞引發國會行動",
-      "summary": "美國眾議院以331票對0票透過一系列晶片出口管制法案，旨在限制先進AI晶片流向中國等對手國家。此舉為輝達執行長黃仁勳相關醜聞後，國會對科技出口監管鬆散的強烈回應，法案已送交川普簽署。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/125066/9954496",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35633410.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-      "published_at": "2026-12-22T07:47:26+08:00",
-      "rank": 1
-    },
-    {
-      "id": "ea13c7b5529b86f5",
-      "category": "us",
-      "title": "馬斯克捐贈SpaceX股票入川普帳戶 籲家長儘速申領",
-      "summary": "SpaceX宣佈向符合資格的「川普帳戶」持有人捐贈股票，每名兒童獲贈2股，價值約304美元。川普呼籲家長儘速啟用帳戶申領，該計畫預計惠及數千萬名美國兒童，為史上大規模慈善捐贈之一。",
+      "title": "歐洲各國借鏡北歐「總體防衛」模式 強化民間危機應變",
+      "summary": "面對歐洲網路攻擊與破壞活動增加，各國正參考北歐的「總體防衛」模式，將國家安全視為軍方、政府、企業與公民的共同責任。專家指出，此模式需長期建立信任與協調，難以直接複製。",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108551965-1794838276373-gettyimages-2305307388-vcg111682496861.jpeg?v=1794838318&w=1920&h=1080",
-      "published_at": "2026-12-22T00:34:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108575457-1797863540628-gettyimages-2212010457-AFP_43VN24T.jpeg?v=1797863741&w=1920&h=1080",
+      "published_at": "2026-12-22T14:00:01+08:00",
       "rank": 2
     },
     {
-      "id": "d78bea44ad09634e",
-      "category": "stocks",
-      "title": "臺股失守39000點大關 臺積電股價下跌",
-      "summary": "臺股今（22日）開盤走低，指數下跌逾500點，失守39000點關卡。臺積電股價同步走弱，盤中下跌35元至2160元，市場關注後續走勢與美股連動影響。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3292749",
-      "image_url": "https://cdn2.ettoday.net/images/6867/c6867870.jpg",
-      "published_at": "2026-12-22T09:03:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "7595846015a8163d",
-      "category": "stocks",
-      "title": "耐吉股價慘跌恐遭道瓊除名 科技股有望遞補",
-      "summary": "運動用品大廠耐吉因營運陷入苦戰，股價跌至30美元出頭，面臨遭道瓊工業指數除名風險。分析指出，Meta與特斯拉等科技股為潛在遞補人選，但可能需先進行股票分割以符合道瓊股價加權機制。",
+      "id": "8aabe6bd5d455fa1",
+      "category": "taiwan",
+      "title": "臺南雙警命案二審改判無期徒刑 家屬悲憤痛斥司法已死",
+      "summary": "臺南雙警命案被告林信吾二審改判無期徒刑，引發殉職警曹瑞傑家屬強烈不滿，痛斥判決荒謬且讓家屬陷入地獄。國民黨臺南市議會黨團號召民眾前往高分院抗議，表達對司法判決的失望。",
       "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/6811/9954650",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35633640.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600",
-      "published_at": "2026-12-22T09:33:42+08:00",
-      "rank": 2
-    },
-    {
-      "id": "e68fda1c49d3b835",
-      "category": "finance",
-      "title": "川普簽署公告對進口無煙煤加徵100%關稅",
-      "summary": "美國總統川普簽署公告，以國安疑慮為由，對進口無煙煤課徵100%關稅，預計2027年1月11日生效。臺灣、日本、韓國及歐盟等合作夥伴適用稅率上限為15%，此舉旨在扶持美國國內煤炭與鋼鐵產業。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/6811/9954589",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35633531.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-      "published_at": "2026-12-22T08:58:54+08:00",
+      "url": "https://udn.com/news/story/7315/9956862",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35637051.jpg&M=1&s=Y&x=70&y=15&sw=1154&sh=751&exp=3600",
+      "published_at": "2026-12-23T08:30:09+08:00",
       "rank": 1
     },
     {
-      "id": "54cbed0d4530939c",
-      "category": "finance",
-      "title": "鴻海子公司斥資13.28億元 取得阿爾特汽車5%股權",
-      "summary": "鴻海公告，旗下中國大陸子公司富鼎電子科技（嘉善）董事會決議，以約人民幣2.69億元（約新臺幣13.28億元）取得阿爾特汽車技術股份有限公司5%股權，此舉為鴻海長期投資佈局的一環。",
+      "id": "8eb3f5832316ddff",
+      "category": "taiwan",
+      "title": "高雄男毒駕失控衝撞路邊機車 16輛車慘遭橫掃全毀",
+      "summary": "高雄市楠梓區23日凌晨發生毒駕車禍，39歲盧姓男子駕車失控衝撞路邊停放的16輛機車，現場碎片散落。警方到場後確認盧男毒品快篩呈陽性，訊後依公共危險罪嫌移送法辦。",
       "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3292743",
-      "image_url": "https://cdn2.ettoday.net/images/3874/c3874220.jpg",
-      "published_at": "2026-12-22T09:10:00+08:00",
+      "url": "https://www.ettoday.net/news/20261223/3293289.htm",
+      "image_url": "https://cdn2.ettoday.net/images/9070/e9070742.jpg",
+      "published_at": "2026-12-23T09:02:00+08:00",
       "rank": 2
     },
     {
-      "id": "1712026933170ed4",
-      "category": "technology",
-      "title": "輝達執行長黃仁勳發年終信 坦承失誤並承諾強化合規",
-      "summary": "輝達執行長黃仁勳發出年終公開信，針對近期公司面臨的挑戰向員工緻歉，坦承個人失誤並承諾贏回信任。他強調將透過新的董事會監督機制及合規安全團隊，強化技術保護與合規管理。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261222001463-260410?ctrack=pc_main_alert_p01",
-      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-11/1600/B02A00_P_01_02.jpg",
-      "published_at": "2026-12-22T09:42:50+08:00",
+      "id": "310c0e1fc285906d",
+      "category": "us",
+      "title": "川普對晶片出口管制法案持保留態度 稱需再評估影響",
+      "summary": "美國總統川普對國會透過的晶片出口管制法案表示懷疑，認為可能損害美國晶片產業並導致股價下跌。儘管國會以壓倒性票數透過，川普仍未明確表態是否簽署，並強調美中關係穩固。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6813/9956836",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35637018.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-23T08:03:07+08:00",
       "rank": 1
     },
     {
-      "id": "a3b04490ef61fa3d",
-      "category": "technology",
-      "title": "華爾街看好臺積電 預估明年營收成長38%",
-      "summary": "華爾街分析師看好臺積電在AI浪潮中的受惠地位，預估2027年營收可望成長38%。分析師給出臺積電ADR平均目標價達592.09美元，認為若AI晶片需求持續，市值有望挑戰3兆美元。",
+      "id": "232226105aa66444",
+      "category": "us",
+      "title": "川普反擊紐時外交政策批評 宣稱取得多項重大勝利",
+      "summary": "針對《紐約時報》指其外交政策受挫，川普發文反擊，細數包括委內瑞拉軍事行動、伊朗封鎖等18項政績，強調自己「只會贏」，並駁斥外界對其外交政策災難性的評價。",
       "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%BF%8E%E8%B2%B7%E9%80%B2%E5%A5%BD%E6%99%82%E6%A9%9F-%E8%8F%AF%E7%88%BE%E8%A1%97%E7%9C%8B%E5%A5%BD%E5%86%8D%E6%BC%B277-014853963.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/b7d9db20311ebfdc0ce41441bc8e1188a8ac1b34a95bb29f4c6b1f708081a580/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnownews.com%2Fbe86327dfd92a4905eb8143ed0cf0505_up.jpg",
-      "published_at": "2026-12-22T09:48:53+08:00",
+      "url": "https://tw.news.yahoo.com/%E6%96%B0-%E6%88%91%E5%8F%AA%E6%9C%83%E8%B4%8F-%E5%B7%9D%E6%99%AE%E6%80%92%E8%BD%9F-%E7%B4%90%E6%99%82-%E6%9B%AC3%E5%A4%A7%E6%88%B0%E6%9E%9C-000500160.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/1a136732b403b7e29507e7e6cbb13392649ec9e06ec80b7070c520f2880c7bad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F334b130dfe0adbd5abb0d345174302f7.jpg",
+      "published_at": "2026-12-23T08:05:00+08:00",
       "rank": 2
     },
     {
-      "id": "ccb0b2e173a66cde",
+      "id": "419b583d4490cb48",
+      "category": "stocks",
+      "title": "美晶片管制法案衝擊 臺股早盤重挫逾400點",
+      "summary": "受美國透過晶片出口管制法案及費半指數重挫影響，臺股23日開盤走低，早盤跌幅擴大至逾400點，臺積電股價亦下跌約30元。市場關注後續籌碼整頓與AI供應連結串列現。",
+      "source": "Yahoo 奇摩新聞",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%97%A9%E7%9B%A4%E8%B7%8C%E9%80%BE400%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C30%E5%85%83-010513732.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/e6cbe11eee3de924936bd0f5b02afe6648c257d1cedd41200534643abb61af5f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fcna.com.tw%2Ffa463d5bd5ea5b25f57ba55ba38edfcb.jpg",
+      "published_at": "2026-12-23T09:05:43+08:00",
+      "rank": 1
+    },
+    {
+      "id": "8eb2eaf5e39f9f2f",
+      "category": "stocks",
+      "title": "輝達遭標普降評至AA- 專家憂AI產業融資成本攀升",
+      "summary": "標普全球評級將輝達長期信用評等調降至「AA-」，並列為負向展望，主因涉及出口管制違規及主管監督缺失。專家警告，此舉恐推高半導體業融資成本，對AI產業造成連鎖衝擊。",
+      "source": "Yahoo 奇摩新聞",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E9%81%AD%E9%99%8D%E8%A9%95-%E5%B0%88%E5%AE%B6%E6%86%82ai%E7%94%A2%E6%A5%AD%E9%AA%A8%E7%89%8C%E6%95%88%E6%87%89-232517417.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/05c09d3a3f6c16476c2877824d731daa999ada3c5913ffc76652c865309cbe32/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnownews.com%2F0ef03257e6edea3d57f6c2c00f0defab_up.jpg",
+      "published_at": "2026-12-23T07:25:17+08:00",
+      "rank": 2
+    },
+    {
+      "id": "d919549f76beedff",
+      "category": "finance",
+      "title": "中國公債殖利率創新低 市場憂陷日本式長期停滯",
+      "summary": "中國10年期公債殖利率跌至約1.5%的歷史低點，反映國內消費疲軟與企業借貸意願低落。市場擔憂中國經濟恐步入日本式長期停滯，且出口製造業的韌性難以帶動內需復甦。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108072563-1733499230878-gettyimages-2188546807-14.jpeg?v=1735836712&w=1920&h=1080",
+      "published_at": "2026-12-22T10:48:32+08:00",
+      "rank": 1
+    },
+    {
+      "id": "aad18c9991d47ec2",
+      "category": "finance",
+      "title": "郵局存款利率調升半碼 青安貸款利率同步上漲",
+      "summary": "中華郵政宣佈調升存款利率，青安貸款利率隨之調升半碼，財政部定調不再加碼補貼。青安3.0前三年利率升至1.9%，公股銀行提醒民眾應評估財務負擔，以降低違約風險。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7239/9956591",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35636705.jpg&M=1&s=Y&x=0&y=144&sw=921&sh=614&exp=3600",
+      "published_at": "2026-12-23T00:23:30+08:00",
+      "rank": 2
+    },
+    {
+      "id": "c15c26fdf7613c5c",
+      "category": "china",
+      "title": "金正恩宣示強化核武力 祭出神秘核戰備追加措施",
+      "summary": "北韓領導人金正恩在黨內會議中宣示將強化核武力，並透露新部隊已配備新型武器進入戰備狀態。會議透過關鍵核戰備追加措施，但未公開細節，外界推測與美韓軍事合作升溫有關。",
+      "source": "Yahoo 奇摩新聞",
+      "url": "https://tw.news.yahoo.com/%E7%84%A1%E8%A6%96%E5%B7%9D%E6%99%AE%E5%96%8A%E8%A9%B1-%E9%87%91%E6%AD%A3%E6%81%A9%E6%9B%9D-%E6%96%B0%E9%83%A8%E9%9A%8A%E9%85%8D%E6%96%B0%E6%AD%A6%E5%99%A8-%E5%86%8D%E7%A5%AD%E7%A5%9E%E7%A7%98%E6%A0%B8%E6%88%B0%E5%82%99%E9%97%9C%E9%8D%B5%E6%8E%AA%E6%96%BD-004600630.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/37a6ef6ead5aa1c05ffad5dd64fda8a863941e00728e1e58d2f78eba3c34b6f3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2Fae9d12b725518c0dbb707eec61f07cc0.jpg_up.jpg",
+      "published_at": "2026-12-23T08:46:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "0af20059a74444a3",
+      "category": "china",
+      "title": "美晶片管制法案過關 北京揚言採取反制措施",
+      "summary": "針對美國透過晶片出口管制法案，中國商務部抨擊美方將科技產業合作政治化，並揚言將採取反制措施。專家分析，北京可能透過管制稀土出口、限制關鍵零元件供應等手段進行報復。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6809/9956569",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35636722.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "9bd86e4c3b000fbf",
+      "category": "technology",
+      "title": "黃仁勳揭露輝達接班計畫 採臨時營運主管團隊模式",
+      "summary": "輝達執行長黃仁勳表示，已與董事會制定接班計畫，若發生突發狀況將由「臨時營運主管團隊」接手，而非指定單一接班人，以避免團隊內部互動失調。他強調目前無意卸任。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/125066/9956818",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35637004.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-23T07:42:49+08:00",
+      "rank": 1
+    },
+    {
+      "id": "c752803961c1501b",
+      "category": "technology",
+      "title": "SpaceX星艦測試成功 首次實現推進器與太空船雙回收",
+      "summary": "SpaceX成功完成星艦測試飛行，首次在同一任務中回收推進器與太空船，標誌著該公司在提升火箭可靠性與重複使用性方面取得重大里程碑，對其未來商業發射計畫至關重要。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576416-1797968803874-Screenshot_2026-12-22_at_24532_PM.png?v=1797968941&w=1920&h=1080",
+      "published_at": "2026-12-23T03:49:54+08:00",
+      "rank": 2
+    },
+    {
+      "id": "1004897dbaca4995",
       "category": "design",
-      "title": "彰化福興帆布工廠深耕50年 提供客製化防護方案",
-      "summary": "位於彰化福興鄉的鹿港帆布，深耕帆布製造與加工領域逾50年。透過直營工廠提供工廠隔間、貨車帆布及體育安全墊材等客製化服務，強調以扎實工藝與耐用材質，滿足不同產業的現場防護需求。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E5%BD%B0%E5%8C%96%E7%A6%8F%E8%88%88%E5%B8%86%E5%B8%83%E5%B7%A5%E5%BB%A0%E6%B7%B1%E8%80%9550%E5%B9%B4-%E7%9B%B4%E7%87%9F%E8%A3%BD%E9%80%A0%E7%B4%AF%E7%A9%8D%E5%B8%82%E5%A0%B4%E5%8F%A3%E7%A2%91-022453374.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/3a2836f33c3db28428fe47c69c6031dd4a90da0e880606a2cc2b283eff63d523/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Flifetoutiao_news_333%2F33169b54ec0113df378163d1924820eb.jpg_up.jpg",
-      "published_at": "2026-12-22T10:24:53+08:00",
+      "title": "HONDA Step WGN大改款傳聞 換裝新平臺與油電系統",
+      "summary": "日本HONDA國民7人座MPV Step WGN傳出將迎來大改款，預計搭載全新平臺與e:HEV油電技術，提升空間機能與節能表現。臺灣車迷對此車款匯入市場表達高度期待。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://speed.ettoday.net/news/3293264",
+      "image_url": "https://cdn2.ettoday.net/images/9070/e9070696.jpg",
+      "published_at": "2026-12-23T09:03:00+08:00",
       "rank": 1
+    },
+    {
+      "id": "190a92319b802961",
+      "category": "design",
+      "title": "英國首相柏南拋廢除上議院政策 遭質疑執行難度高",
+      "summary": "英國首相柏南在「十年政綱」中提出廢除上議院，旨在強化改革形象。然而此舉引發憲政爭議，且在兩百頁政綱中被視為最難實現的政策，其執行成果與必要性受到外界質疑。",
+      "source": "聯合新聞網",
+      "url": "https://global.udn.com/global_vision/story/8663/9953405",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35632097.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1200&exp=3600",
+      "published_at": "2026-12-22T09:54:32+08:00",
+      "rank": 2
     }
   ],
   "source_status": [
     {
       "source": "Yahoo 奇摩新聞",
-      "verified_candidates": 11
+      "verified_candidates": 9
     },
     {
       "source": "聯合新聞網",
-      "verified_candidates": 12
+      "verified_candidates": 13
     },
     {
       "source": "ETtoday 新聞雲",
-      "verified_candidates": 16
+      "verified_candidates": 15
     },
     {
       "source": "中時新聞網",
-      "verified_candidates": 6
+      "verified_candidates": 8
     },
     {
       "source": "CNN",
@@ -171,7 +204,7 @@
     },
     {
       "source": "CNBC",
-      "verified_candidates": 7
+      "verified_candidates": 9
     }
   ]
 }
