@@ -1,202 +1,202 @@
 {
-  "edition": "2026-12-26",
-  "updated_at": "2026-12-26T08:58:51.730964+08:00",
-  "window_start": "2026-12-25T08:58:32.851973+08:00",
-  "window_end": "2026-12-26T08:58:32.851973+08:00",
+  "edition": "2026-12-27",
+  "updated_at": "2026-12-27T08:25:34.405442+08:00",
+  "window_start": "2026-12-26T08:25:16.484880+08:00",
+  "window_end": "2026-12-27T08:25:16.484880+08:00",
   "articles": [
     {
-      "id": "f342ba87d136bc4c",
+      "id": "c031184b1013eda8",
       "category": "international",
-      "title": "芬蘭擊落疑俄國巡弋飛彈 北約宣佈加強東翼防線",
-      "summary": "芬蘭政府指控俄國巡弋飛彈侵犯領空並遭軍方擊落，北約秘書長呂特宣佈將持續強化東翼防務。此事件反映俄烏戰爭外溢風險增高，地緣政治緊張升溫可能間接影響全球金融與能源市場穩定。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261226/3294968.htm",
-      "image_url": "https://cdn2.ettoday.net/images/9074/e9074674.jpg",
-      "published_at": "2026-12-26T08:26:00+08:00",
+      "title": "馬爾地夫耶誕禁令髮夾彎！政府改口度假村可照常慶祝",
+      "summary": "馬爾地夫伊斯蘭事務部日前以違背信仰為由，宣佈全境禁止耶誕慶祝活動，引發國際輿論與美國國務院關切。政府於26日緊急改口，稱禁令發布未經核准，度假村可照常舉辦節慶活動，並已啟動內部調查。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261226003179-260408?ctrack=pc_main_alert_p01",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-26/1600/20261226003183.jpg",
+      "published_at": "2026-12-26T23:37:49+08:00",
       "rank": 1
     },
     {
-      "id": "f70456448734bc39",
+      "id": "f944ecdee44f40b7",
       "category": "international",
-      "title": "馬斯克警告日本走向衰亡 每百新生兒對應219人死亡",
-      "summary": "馬斯克轉發日本官方統計圖表，指出日本每年死亡人數為出生人數的兩倍，每100名新生兒對應219人死亡，形容日本正走向衰亡。相較之下，韓國出生人數近期則出現止跌回升趨勢。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261225/3294774.htm",
-      "image_url": "https://cdn2.ettoday.net/images/9038/e9038265.jpg",
-      "published_at": "2026-12-25T15:29:00+08:00",
+      "title": "俄烏耶誕停火結束！俄軍狂轟烏克蘭能源設施",
+      "summary": "俄烏耶誕停火協議結束後僅70分鐘，俄軍即以飛彈與無人機大規模空襲烏克蘭10個地區，導致基輔等地供水中斷。澤倫斯基警告俄方正囤積飛彈，恐在元旦前發動更猛烈攻擊。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6809/9964172",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/27/35648498.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-27T08:20:38+08:00",
       "rank": 2
     },
     {
-      "id": "5dce81b5c0ebdc54",
+      "id": "489b8cebd801a8b2",
       "category": "taiwan",
-      "title": "苗博雅遭殺警案逃死洗版 賈永婕現身留言區力挺",
-      "summary": "臺北市議員苗博雅宣誓就職後發文，卻因臺南殺警案兇嫌二審逃死議題遭網友洗版追問廢死立場。臺北101董事長賈永婕現身留言區寫下「加油阿苗」力挺，引發網路熱議。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/7328/9963053",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/26/35646833.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-      "published_at": "2026-12-26T08:37:23+08:00",
-      "rank": 1
-    },
-    {
-      "id": "5b092e04d16a4c12",
-      "category": "taiwan",
-      "title": "基隆正副議長選舉藍營跑票 謝立功：對謝國樑的警鐘",
-      "summary": "基隆市正副議長選舉中，國民黨提名人選落敗，由無黨籍藍敏煌、蔡旺璉在民進黨奧援下當選。民眾黨前秘書長謝立功分析，此結果顯示國民黨基隆市黨部操盤失靈，更是對市長謝國樑施政路線的不信任表態。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261226/3294961.htm",
-      "image_url": "https://cdn2.ettoday.net/images/9072/e9072716.jpg",
-      "published_at": "2026-12-26T08:00:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "779eaadec80891b0",
-      "category": "us",
-      "title": "川普允簽晶片管制法案 稱將運用行政裁量權執行",
-      "summary": "美國國會透過晶片出口管制法案，川普表示將簽署，但強調執行細節由總統決定。外界推測川普可能運用行政裁量權放寬執行力道，以減輕對美中關係的衝擊，並緩解北京的隱憂。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/6813/9962900",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/25/35646597.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-      "published_at": "2026-12-26T00:00:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "ff75cc822e4432fb",
-      "category": "us",
-      "title": "川普耶誕發文火力全開 痛批犯罪與非法移民問題",
-      "summary": "川普於耶誕節發文，除祝賀外更痛批犯罪與非法移民問題，點名紐約、芝加哥等民主黨執政城市治安惡化。他揚言將把犯罪者趕出美國，並強調自己有能力迅速解決治安與邊境危機。",
+      "title": "金門衛生局長任用爭議！學者批陳玉珍架空中央政策",
+      "summary": "金門縣長當選人陳玉珍任命僅具中國醫師執照者擔任衛生局長，引發「未統先治」質疑。學者指出，依兩岸條例我國不採認中國醫事學歷，此舉形同藉政務職任命架空中央法規，將金門變為兩岸融合實驗區。",
       "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E8%80%B6%E8%AA%95%E7%99%BC%E6%96%87%E7%81%AB%E5%8A%9B%E5%85%A8%E9%96%8B-%E7%97%9B%E6%89%B9%E7%8A%AF%E7%BD%AA%E8%88%87%E7%A7%BB%E6%B0%91-000927317.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/173760952f858ada861c1209122b55032c453bffa7ac0fa551ea2a61decfc2da/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnownews.com%2Faa71032c2fc31c413a141867f63834a8_up.jpg",
-      "published_at": "2026-12-26T08:09:27+08:00",
+      "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E5%9F%B7%E7%85%A7%E9%86%AB%E5%B8%AB%E7%95%B6%E9%87%91%E9%96%80%E8%A1%9B%E7%94%9F%E5%B1%80%E9%95%B7-%E5%AD%B8%E8%80%85%E6%89%B9%E9%99%B3%E7%8E%89%E7%8F%8D-%E4%BB%A5%E9%87%91%E5%BB%88%E8%9E%8D%E5%90%88%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%A4%AE%E6%94%BF%E7%AD%96-000734204.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+      "published_at": "2026-12-27T08:07:34+08:00",
+      "rank": 1
+    },
+    {
+      "id": "f35c49e1727a40b7",
+      "category": "taiwan",
+      "title": "新自強號出軌事故！乘客控緊急通報鈕失靈",
+      "summary": "臺鐵132次新自強號26日發生出軌事故，車廂撞擊月臺導致毀損。乘客指控事發時緊急通報鈕失靈，列車未立即停車反而持續行駛至柳營站，質疑臺鐵應變機制與乘務員警覺性不足。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261227000177-260405?ctrack=pc_main_alert_p02",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-27/1600/20261227000178.jpg",
+      "published_at": "2026-12-27T03:21:26+08:00",
       "rank": 2
     },
     {
-      "id": "736de62c4488e4ab",
+      "id": "5fc9035df54a6b82",
+      "category": "us",
+      "title": "川普擬對古巴動武？美軍空中加油機集結佛州",
+      "summary": "美國總統川普正評估對古巴採取軍事或經濟打擊，美軍近期動向頻繁，包括至少16架空中加油機抵達佛州，且有軍艦現蹤古巴外海。古巴政府已更新國防計畫，美國國會則對潛在衝突表達憂慮。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108577490-1798303854860-2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_3_USA-DEFENCE-CUBA_1.JPG?v=1798304303&w=1920&h=1080",
+      "published_at": "2026-12-27T00:55:20+08:00",
+      "rank": 1
+    },
+    {
+      "id": "5fcaad7bb482d726",
+      "category": "us",
+      "title": "民主黨重掌國會！川普第二任期恐面臨孤立",
+      "summary": "美國新國會將於明年1月上路，民主黨重掌參眾兩院控制權。川普雖握有行政與否決權，但黨內掌控力鬆動，若缺乏共和黨奧援，其第二任期最後兩年的政策推動將面臨嚴峻挑戰。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261226000033-260408",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-25/1600/20261225003315.jpg",
+      "published_at": "2026-12-26T11:41:31+08:00",
+      "rank": 2
+    },
+    {
+      "id": "3028d795c164675b",
       "category": "stocks",
-      "title": "高股息ETF三雄年度對決 00878含息報酬率居冠",
-      "summary": "2026年臺股震盪，高股息ETF表現亮眼。統計至12月24日，國泰永續高股息（00878）含息報酬率達43.02%，超越元大臺灣50（0050），成為人氣高股息ETF之冠。",
+      "title": "臺股2027展望！投顧高層：慢牛走勢挑戰5萬點",
+      "summary": "多家投顧高層預期2027年臺股將由快牛轉為「慢牛」，高點落在下半年。儘管AI發展面臨基建與監理挑戰，但企業獲利成長可期，樂觀情境下指數有機會挑戰5萬點大關。",
       "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3294955",
-      "image_url": "https://cdn2.ettoday.net/images/9074/e9074801.jpg",
-      "published_at": "2026-12-26T08:22:00+08:00",
+      "url": "https://finance.ettoday.net/news/3295102",
+      "image_url": "https://cdn2.ettoday.net/images/7575/e7575824.jpg",
+      "published_at": "2026-12-26T13:26:00+08:00",
       "rank": 1
     },
     {
-      "id": "12f9bcd8a335ba7d",
+      "id": "49e2467cd64aa9f9",
       "category": "stocks",
-      "title": "女股神伍德12月兩度出手 加碼臺積電近3億元",
-      "summary": "「女股神」伍德旗下方舟投資於12月兩度加碼臺積電ADR，共斥資近2,000萬美元買進約6萬股。多家外資投行亦相繼調高臺積電目標價，看好先進製程與AI需求帶來的成長動能。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3294592",
-      "image_url": "https://cdn2.ettoday.net/images/6231/e6231158.jpg",
-      "published_at": "2026-12-25T10:17:00+08:00",
+      "title": "南韓股市雲霄飛車！AI狂熱後崩跌慘烈",
+      "summary": "南韓股市2026年經歷劇烈震盪，AI概念股暴漲後崩跌，導致許多運用槓桿的散戶慘遭斷頭。分析師指出，市場亢奮轉為恐懼，許多投資人辛苦累積的儲蓄在下半年大幅蒸發。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6811/9963764",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/26/35647975.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "published_at": "2026-12-26T18:16:03+08:00",
       "rank": 2
     },
     {
-      "id": "4799067ed8c9a0f8",
+      "id": "c6e8117848811638",
       "category": "finance",
-      "title": "經長龔明鑫：今年GDP看增13.54% AI革命不可逆",
-      "summary": "經濟部長龔明鑫指出，受AI商機帶動，今年經濟成長率有望達13.54%。產業佈局已可見五年後，部分半導體業者已提出2030年後用地需求，顯示AI產業革命趨勢已不可逆轉。",
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/7238/9962847",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/25/35646528.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
-      "published_at": "2026-12-26T02:51:20+08:00",
+      "title": "中信金併安泰銀！存款市佔率將衝國銀第一",
+      "summary": "中信金斥資310億元收購安泰銀，惠譽信評認為此舉對中信金信用概況影響中性。合併後中信銀存款市佔率預計提升至8.7%，將超越臺灣銀行，成為國記憶體款規模最大的銀行。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://finance.ettoday.net/news/3295289",
+      "image_url": "https://cdn2.ettoday.net/images/9063/e9063386.jpg",
+      "published_at": "2026-12-27T06:05:00+08:00",
       "rank": 1
     },
     {
-      "id": "36104ac17fe14d25",
+      "id": "43a0051a44769d60",
       "category": "finance",
-      "title": "運價機動調整 元月歐美線擬漲千美元",
-      "summary": "受洛杉磯港口壅塞及農曆年前出貨影響，貨櫃船運市場艙位轉緊。船公司擬於明年1月調升歐美線運價，每大箱預計調漲1,000美元，上海航運交易所貨櫃運價指數SCFI今日小漲1.79%。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3294791",
-      "image_url": "https://cdn2.ettoday.net/images/8235/e8235233.jpg",
-      "published_at": "2026-12-25T15:51:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "66114af08c1e3323",
-      "category": "china",
-      "title": "陸外交部籲美方勿實施晶片法案 否則必將堅決反制",
-      "summary": "針對美國擬立法加強晶片出口管制，中國外交部發言人郭嘉昆表示，該法案嚴重損害兩國關係，破壞全球半導體供應鏈穩定。中方敦促美方停止將科技問題政治化，否則必將採取堅決反制措施。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261225/3294817.htm",
-      "image_url": "https://cdn2.ettoday.net/images/7314/e7314735.jpg",
-      "published_at": "2026-12-25T16:42:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "dbc2828b5d6410d7",
-      "category": "china",
-      "title": "海南封關週年 關稅紅利吸外籍客機進場維修",
-      "summary": "海南自貿港封關運作滿週年，受惠於航權開放與保稅航油等政策，航空維修成本降低10%至15%。國際業務佔比顯著提升，海南正致力打造面向東南亞的航空服務保障基地。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20261226/3294917.htm",
-      "image_url": "https://cdn2.ettoday.net/images/9074/e9074732.jpg",
-      "published_at": "2026-12-26T07:30:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "59a575708a6b4195",
-      "category": "technology",
-      "title": "AI晶片價值大洗牌 資誠預言記憶體通膨將至",
-      "summary": "資誠報告指出，隨著AI運算需求轉向推論，記憶體在資料中心半導體價值佔比將升至45%，GPU則降至26%。AI商機擴散至GPU以外元件，產業恐掀起「記憶體通膨」現象。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3292304",
-      "image_url": "https://cdn2.ettoday.net/images/8329/e8329867.jpg",
-      "published_at": "2026-12-26T00:43:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "42b4ee118be2db4b",
-      "category": "technology",
-      "title": "紐時：美國晶片管制再收緊 延長對中AI領先優勢",
-      "summary": "美國國會透過新晶片管制法案，專家分析此舉加上打擊走私行動，可使美國在AI領域對中國的領先優勢再延長至少2個月。然而，中國正加緊自主研發，並透過其他地區取得高階算力。",
+      "title": "銀行公會出手！信貸審核禁計入股票市值",
+      "summary": "為控管信貸風險，銀行公會發函要求銀行辦理無擔保授信時，不得將股票、ETF市值折算計入月收入。此舉將降低客戶信貸額度，預料信貸業務量較大的民營銀行受影響最深。",
       "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/6811/9963064",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/26/35646847.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-      "published_at": "2026-12-26T08:48:20+08:00",
+      "url": "https://udn.com/news/story/7239/9963993",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/26/35648241.jpg&M=1&s=Y&x=0&y=0&sw=510&sh=340&exp=3600",
+      "published_at": "2026-12-27T01:42:45+08:00",
       "rank": 2
     },
     {
-      "id": "d8e021e6ebb31b76",
-      "category": "design",
-      "title": "日潮牌graniph插旗信義 珍奶小籠包限定款萌翻",
-      "summary": "日本影象設計品牌graniph進駐臺北信義區，以「Play Box Store」為概念打造銀色空間。門市推出結合臺灣珍奶、小籠包元素的限定商品，並搶先日本開賣聯名系列。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://fashion.ettoday.net/news/3293151",
-      "image_url": "https://cdn2.ettoday.net/images/9070/e9070480.jpg",
-      "published_at": "2026-12-26T08:00:00+08:00",
+      "id": "91f8bb35d767aaca",
+      "category": "china",
+      "title": "中國爆首例AI駭客入侵！逾50家支付機構受害",
+      "summary": "中國逾50家第三方支付機構遭駭客利用AI工具入侵，透過ERP系統漏洞修改程式碼並下發劃款指令，單一企業損失達數百萬元人民幣。監管機構已發出風險提示，要求企業加強防護。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261227000068-260408?ctrack=pc_main_hot_p07",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-27/1600/20261227000069.jpg",
+      "published_at": "2026-12-27T00:15:47+08:00",
       "rank": 1
     },
     {
-      "id": "188a418ef2c7fd35",
+      "id": "6e2f396d38bd8060",
+      "category": "china",
+      "title": "習近平主持民主生活會：要求營造暢所欲言氛圍",
+      "summary": "中共政治局召開民主生活會，習近平要求高階幹部營造「暢所欲言、團結和諧」的民主氛圍，廣納善言以凝聚智慧。同時強調落實中央八項規定，持續糾治形式主義與官僚主義。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20261226/3295034.htm",
+      "image_url": "https://cdn2.ettoday.net/images/8088/e8088447.jpg",
+      "published_at": "2026-12-26T10:42:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "ae2c77e6a9d6b193",
+      "category": "technology",
+      "title": "美國管制趨嚴！2027年AI伺服器出貨增幅下修",
+      "summary": "受美國擴大晶片出口管制及遠端算力監管影響，TrendForce下修2027年全球AI伺服器出貨年增幅至28-29%。供應鏈長短料問題與地緣政治風險，持續增添市場需求不確定性。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://finance.ettoday.net/news/3295300",
+      "image_url": "https://cdn2.ettoday.net/images/7777/e7777584.jpg",
+      "published_at": "2026-12-27T06:04:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "c817c5cce68d0ec3",
+      "category": "technology",
+      "title": "資安長夜不成眠！AI駭客攻擊工業化升級",
+      "summary": "AI駭客攻擊已進入工業化階段，企業資安團隊面臨修補寬限期縮短至22小時的壓力。專家警告，AI駭客能自動尋找破口並隱匿軌跡，企業需24小時不停歇防護，終端消費者亦應提高個資保護警覺。",
+      "source": "Yahoo 奇摩新聞",
+      "url": "https://tw.news.yahoo.com/%E9%8F%A1%E8%A9%95-%E8%B3%87%E5%AE%89%E9%95%B7%E5%A4%9C%E4%B8%8D%E6%88%90%E7%9C%A0-221000373.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/3ce83d3f650e574dd0a91aaf46f0e4dd92fcf5feceb8a434141f6976f7aa3263/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fmirrordaily_390%2F9573191c6dd4c268cbcdb08d6c81e40f",
+      "published_at": "2026-12-27T06:10:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "332e1fb6d10e33b6",
       "category": "design",
-      "title": "ChatY2K復古聊天機器人登場 知識停留在1999年",
-      "summary": "AI網頁「ChatY2K」爆紅，介面充滿千禧年復古風格，模型知識僅限1999年以前。開發團隊藉此研究AI在缺乏後續歷史資訊下的預測與推理能力，提供使用者一場跨時空對話體驗。",
+      "title": "電梯鏡子不只為自拍！揭密4大實用設計功能",
+      "summary": "電梯內裝設鏡子具備多項設計巧思：協助輪椅族確認後方障礙物、減輕密閉空間的心理壓迫感、透過轉移注意力縮短等待感受，以及提高乘客對周遭環境的警覺性，兼顧無障礙與安全需求。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20261226/3291339.htm",
+      "image_url": "https://cdn2.ettoday.net/images/9066/e9066273.png",
+      "published_at": "2026-12-26T23:06:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "c3ef3bb2801a9332",
+      "category": "design",
+      "title": "DJI Osmo Mobile 9開箱！升級多人跟拍與演唱會模式",
+      "summary": "DJI推出新款三軸手機穩定器，升級智慧跟隨9.0，支援最多8人多人跟拍。機身整合延長桿與三腳架，並新增演唱會模式，透過雙鏡頭增強追蹤，提升拍攝日常Vlog與活動紀錄的便利性。",
       "source": "聯合新聞網",
-      "url": "https://tech.udn.com/tech/story/123454/9953458",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35632205.jpg&M=1&s=Y&x=62&y=0&sw=1189&sh=793&sl=W&fw=1200&exp=3600",
-      "published_at": "2026-12-26T08:30:00+08:00",
+      "url": "https://tech.udn.com/tech/story/123156/9962559",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/25/35646254.jpg&M=1&s=Y&x=112&y=0&sw=1080&sh=720&sl=W&fw=1200&exp=3600",
+      "published_at": "2026-12-27T07:50:00+08:00",
       "rank": 2
     }
   ],
   "source_status": [
     {
       "source": "Yahoo 奇摩新聞",
-      "verified_candidates": 11
-    },
-    {
-      "source": "聯合新聞網",
       "verified_candidates": 10
     },
     {
+      "source": "聯合新聞網",
+      "verified_candidates": 13
+    },
+    {
       "source": "ETtoday 新聞雲",
-      "verified_candidates": 21
+      "verified_candidates": 23
     },
     {
       "source": "中時新聞網",
-      "verified_candidates": 8
+      "verified_candidates": 7
     },
     {
       "source": "CNN",
@@ -204,7 +204,7 @@
     },
     {
       "source": "CNBC",
-      "verified_candidates": 2
+      "verified_candidates": 3
     }
   ]
 }
