@@ -1,202 +1,202 @@
 {
-  "edition": "2027-01-01",
-  "updated_at": "2027-01-01T09:49:00.927135+08:00",
-  "window_start": "2026-12-31T09:48:44.992771+08:00",
-  "window_end": "2027-01-01T09:48:44.992771+08:00",
+  "edition": "2027-01-02",
+  "updated_at": "2027-01-02T09:50:57.744272+08:00",
+  "window_start": "2027-01-01T09:50:40.286134+08:00",
+  "window_end": "2027-01-02T09:50:40.286134+08:00",
   "articles": [
     {
-      "id": "a4ea1f340f71fd6f",
+      "id": "452816bb74800c04",
       "category": "international",
-      "title": "法國政府網站遭駭客攻擊，逾1.2億筆個資與護照掃描檔恐外洩",
-      "summary": "法國政府網站France Titres遭駭客入侵，當局已暫停線上服務。駭客聲稱竊取約1.2億筆資料，包含駕照、身分證及護照掃描檔。法國近期面臨前所未有的網路攻擊浪潮，政府正與AI企業合作強化防禦。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E6%B3%95%E5%9C%8B%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E7%88%86%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6-%E9%80%BE1-2%E5%84%84%E7%AD%86%E8%B3%87%E6%96%99%E5%A4%96%E6%B5%81-%E8%AD%B7%E7%85%A7-%E8%BA%AB%E5%88%86%E8%AD%89%E6%8E%83%E6%8F%8F%E6%AA%94%E6%81%90%E5%A4%96%E6%B4%A9-003833865.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/d53c80401f249974e5236a0c1e04b8dd54e5adf0040a9827c4975a301db4026b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fctwant_com_582%2Fb6100df2e4f73968700a4bf0812e52e3.jpg_up.jpg",
-      "published_at": "2027-01-01T08:38:33+08:00",
+      "title": "美以聯手空襲伊朗多地 伊朗誓言毀滅性反擊",
+      "summary": "美以兩國於1日聯手對伊朗發動大規模空襲，目標鎖定軍事設施與核武能力。伊朗軍方隨即宣佈展開毀滅性反擊，伊朗城市麥什赫德傳出死傷，以色列特拉維夫亦有飛彈殘骸掉落，中東緊張局勢急劇升溫。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20270102000882-260408?ctrack=pc_main_alert_p01",
+      "image_url": "https://images.chinatimes.com/newsphoto/2027-01-02/1600/20270102000959.jpg",
+      "published_at": "2027-01-02T09:17:42+08:00",
       "rank": 1
     },
     {
-      "id": "a27ede46d700aa8e",
+      "id": "f14112cea90a2524",
       "category": "international",
-      "title": "法國國會與土地登記系統接連遭駭，駭客疑為同一人所為",
-      "summary": "法國國民議會網站與土地登記系統近期接連遭駭，駭客留名「0xRuby」，導致網站癱瘓並疑似竊取數千萬筆資料。法國檢方懷疑多起攻擊出自同一駭客，目前已展開調查，並對公共行政服務造成影響。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E6%B3%95%E5%9C%8B%E9%81%AD%E9%A7%AD%E5%AE%A2%E9%80%A3%E7%92%B0%E6%94%BB%E6%93%8A-%E5%9C%8B%E6%9C%83-%E8%BA%AB%E5%88%86%E8%AD%89%E6%8E%A5%E9%80%A3%E5%A4%B1%E5%AE%88-010315324.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/a9bcded544b44d922abafbcb928be1d12c6f32954ede0cd4258b730451d61658/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fnownews.com%2Fe726f08e02a4b99e1af49b60aacf7db9.jpg",
-      "published_at": "2027-01-01T09:03:15+08:00",
-      "rank": 2
-    },
-    {
-      "id": "5526f85e5529b8cc",
-      "category": "taiwan",
-      "title": "賴清德元旦談話：當務之急非內閣改組，盼立院盡速透過總預算",
-      "summary": "賴清德總統於元旦談話中表示，目前無內閣改組考量，肯定卓榮泰內閣在經濟與突發事件處置的表現。他強調當前首要任務是協助百工百業過好年，並呼籲立法院盡速透過中央政府總預算，以利國家建設發展。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20270101001165-260407?ctrack=pc_main_alert_p01",
-      "image_url": "https://images.chinatimes.com/newsphoto/2027-01-01/1600/20270101001170.jpg",
-      "published_at": "2027-01-01T09:12:28+08:00",
-      "rank": 1
-    },
-    {
-      "id": "7538a340c610c57a",
-      "category": "taiwan",
-      "title": "賴清德元旦重申：臺灣製造與中國製造截然不同，不可混為一談",
-      "summary": "賴清德總統於元旦談話中強調，臺灣半導體產業在全球AI浪潮中地位關鍵，並針對川普將臺灣晶片與中國連結的說法回應，強調臺灣製造與中國製造截然不同，兩者不可混為一談，政府將持續推動智慧國家行動方案。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20270101/3298141.htm",
-      "image_url": "https://cdn2.ettoday.net/images/9082/e9082298.jpg",
-      "published_at": "2027-01-01T08:33:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "c21caf90ed8279b3",
-      "category": "us",
-      "title": "川普簽署公告調升加拿大汽車關稅至35%，加國總理卡尼揚言反擊",
-      "summary": "美國總統川普簽署公告，將加拿大進口汽車及核心零件關稅由25%調升至35%，指控加國濫用貿易壁壘。加拿大總理卡尼批評此舉缺乏正當性並違反美墨加協定，警告將採取適當措施保護加國勞工與企業。",
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20270101001159-260408?ctrack=pc_main_alert_p03",
-      "image_url": "https://images.chinatimes.com/newsphoto/2027-01-01/1600/20270101001164.jpg",
-      "published_at": "2027-01-01T09:08:14+08:00",
-      "rank": 1
-    },
-    {
-      "id": "e83be536cb527dd0",
-      "category": "us",
-      "title": "傳川普考慮重啟對伊朗大規模空襲，本人回應尚未做出最終決定",
-      "summary": "美媒報導川普與國安團隊討論對伊朗採取下一步行動，評估是否重啟大規模作戰。川普受訪時表示尚未做出決定，但伊朗外長強硬警告已做好戰爭準備，民主黨議員則揚言將提案限制川普發動大規模作戰的權力。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E5%8F%88%E9%96%8B%E7%81%AB-%E5%82%B3%E5%B7%9D%E6%99%AE-%E9%87%8D%E5%95%9F%E5%B0%8D%E4%BC%8A%E6%9C%97%E7%A9%BA%E8%A5%B2-%E6%9C%AC%E4%BA%BA%E8%A6%AA%E5%9B%9E-%E6%9C%AA%E5%81%9A%E5%87%BA%E6%B1%BA%E5%AE%9A-002300878.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/20b9ff8ba05e26c2c95f36d0e5db780f3ea8639ab657194c496b7fc14c13cdeb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Febc.net.tw%2Fe01454522e902de51b53fd6c39c21bfa.jpg_up.jpg",
-      "published_at": "2027-01-01T08:23:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "30ccafe0fac67411",
-      "category": "stocks",
-      "title": "美伊緊張局勢升溫拖累美股封關收黑，臺指期夜盤重挫509點",
-      "summary": "受美伊緊張局勢與油價飆漲影響，美股四大指數封關全面收黑。臺積電ADR與輝達股價同步下跌，臺指期夜盤受此拖累大跌509點，收在38366點，市場對AI投資回報的疑慮亦持續影響投資人信心。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3298104",
-      "image_url": "https://cdn2.ettoday.net/images/4778/e4778872.jpg",
-      "published_at": "2027-01-01T06:16:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "8d4fbee187f25637",
-      "category": "stocks",
-      "title": "臺股ETF成分股調整：00918砍宏碁納聯電，多檔ETF同步換股",
-      "summary": "臺灣指數公司公佈多檔ETF成分股調整，其中大華優利高填息30（00918）刪除宏碁等13檔個股，納入聯電、富邦金等13檔。凱基優選高股息30等ETF亦進行換股，調整將於盤後或明年1月4日盤前生效。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3297963",
-      "image_url": "https://cdn2.ettoday.net/images/7575/e7575824.jpg",
-      "published_at": "2026-12-31T18:29:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "31ab3be5b7d8d727",
-      "category": "finance",
-      "title": "SCFI運價指數創4年半新高，法人估貨櫃三雄獲利將大幅跳升",
-      "summary": "上海航運交易所公佈SCFI運價指數收在4047.99點，創2022年7月以來新高。法人分析，受全球船舶準班率走低及補貨需求強勁影響，預期貨櫃三雄今年第四季與明年第一季獲利年增率將大幅跳升。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://finance.ettoday.net/news/3297980",
-      "image_url": "https://cdn2.ettoday.net/images/8233/e8233663.jpg",
-      "published_at": "2026-12-31T19:16:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "1d47564101041b24",
-      "category": "finance",
-      "title": "專家示警2027年經濟黑天鵝：AI泡沫與中美地緣政治角力",
-      "summary": "2026年臺灣經濟受AI熱潮帶動表現亮眼，但專家示警2027年需留意兩大黑天鵝：AI產業泡沫化風險，以及中美地緣政治與貿易戰走向。預估今年經濟成長率將回歸常態，約在6%至7%之間。",
-      "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E9%A2%A8%E8%A9%95-2027%E5%B9%B4%E7%B6%93%E6%BF%9F%E6%9C%83%E8%BF%8E%E4%BE%86%E4%BB%80%E9%BA%BC%E6%A8%A3%E7%9A%84%E9%BB%91%E5%A4%A9%E9%B5%9D-012000386.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/93079957f00e01d8aabece4e087e62bf62e806293c5dc8feb4de5c0c32989a3a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fstormmediagroup.com%2Fa498df4333bb46cf49063cbf4abeb9ff_up.jpg",
-      "published_at": "2027-01-01T09:20:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "60e791e22c1d1805",
-      "category": "china",
-      "title": "2026年中國政壇反腐持續，上海市委書記陳吉寧任內落馬",
-      "summary": "中國持續推進反腐，上海市委書記陳吉寧因涉嫌嚴重違紀違法接受調查，創下改革開放以來同屆政治局委員落馬紀錄。此外，前重慶市長黃奇帆等地方大員亦相繼中箭，顯示中共二十一大前夕權力重組與反腐力道未減。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20270101/3298090.htm",
-      "image_url": "https://cdn2.ettoday.net/images/7285/e7285239.jpg",
-      "published_at": "2027-01-01T08:05:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "cc517e54d0423649",
-      "category": "china",
-      "title": "中共軍委高層震盪，張又俠與劉振立接連落馬引發軍界大地震",
-      "summary": "中共中央軍委副主席張又俠與聯合參謀部參謀長劉振立於2026年相繼落馬，官方定調張又俠破壞軍委主席負責制。此波人事震盪使2022年履職的6名軍委將領中已有5人落馬，引發中共軍界史無前例的大地震。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20270101/3298089.htm",
-      "image_url": "https://cdn2.ettoday.net/images/8596/e8596616.jpg",
-      "published_at": "2027-01-01T08:00:00+08:00",
-      "rank": 2
-    },
-    {
-      "id": "e6f5549c471ba421",
-      "category": "technology",
-      "title": "傳蘋果iOS 28將迎三大升級，強化多工處理與AI代理能力",
-      "summary": "傳聞蘋果將於iOS 28系統中強化iPhone多工處理能力，並重新設計通知中心以利分類資訊。此外，蘋果正研發AI代理技術，目標讓Siri能主動完成任務，而非僅是被動解答，預計於年中WWDC亮相。",
-      "source": "ETtoday 新聞雲",
-      "url": "https://www.ettoday.net/news/20270101/3297536.htm",
-      "image_url": "https://cdn2.ettoday.net/images/8922/e8922682.jpg",
-      "published_at": "2027-01-01T09:46:00+08:00",
-      "rank": 1
-    },
-    {
-      "id": "3cffe88b402c3b72",
-      "category": "technology",
-      "title": "美國FAA與AI公司Air Space Intelligence達成協議，取得持股選擇權",
-      "summary": "美國聯邦航空總署（FAA）與AI公司Air Space Intelligence達成協議，取得該公司最高10%的持股選擇權。此合作旨在運用AI技術最佳化空中交通管理，減少航班延誤，且合約採無現金安排。",
+      "title": "中東局勢惡化 英國宣佈暫時撤離駐伊朗使館人員",
+      "summary": "因應美以對伊朗發動大規模軍事行動，區域安全情勢急劇惡化，英國外交部宣佈採取預防性措施，暫時撤離駐伊朗使館人員，並改以遠端方式維持運作。國際油價隨即飆升，市場擔憂中東能源出口恐受衝擊。",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "image_url": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
-      "published_at": "2027-01-01T05:14:28+08:00",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108371248-17908780972026-07-14t014008z_1532514817_rc2adma8mkdn_rtrmadp_0_usa-rimpac.jpeg?v=1790878118&w=1920&h=1080",
+      "published_at": "2027-01-02T04:58:33+08:00",
       "rank": 2
     },
     {
-      "id": "54dc0033c8ae07d2",
-      "category": "design",
-      "title": "外媒點名5類二手智慧家電，恐藏資安隱私風險與硬體耗損",
-      "summary": "外媒指出智慧門鎖、室內監視器、掃地機器人等5類二手智慧家電不建議購買。除可能存在電池衰退與零件老化問題外，前任使用者未解除帳號繫結恐衍生隱私風險，且小眾品牌若停止雲端服務將導致裝置失效。",
-      "source": "聯合新聞網",
-      "url": "https://tech.udn.com/tech/story/123152/9956915",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2023/11/02/0/26784341.jpg&s=Y&x=0&y=0&sw=1022&sh=681&sl=W&fw=1200&exp=3600",
-      "published_at": "2027-01-01T09:00:00+08:00",
+      "id": "188f49ed61fa6bd2",
+      "category": "taiwan",
+      "title": "國民黨立委補選名單出爐 黃敏惠、魏平政獲徵召",
+      "summary": "國民黨完成8縣市立委補選徵召作業，其中嘉義市徵召前市長黃敏惠，彰化縣第4選區徵召律師魏平政。臺中市第7選區則採藍白合作，禮讓民眾黨候選人，補選投票日定於3月13日舉行。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20270102000944-260407?ctrack=pc_main_alert_p02",
+      "image_url": "https://images.chinatimes.com/newsphoto/2026-12-26/1600/20261226001394.jpg",
+      "published_at": "2027-01-02T09:13:02+08:00",
       "rank": 1
     },
     {
-      "id": "69c28012e5d40155",
-      "category": "design",
-      "title": "臺北元旦升旗主視覺設計翻新，融入國防意象與溫暖插畫風格",
-      "summary": "今年臺北元旦升旗典禮主視覺由設計師王子亭操刀，一改嚴肅風格，採用溫暖柔和的插畫筆觸，將國防意象如勇鷹號、無人機與國造軍艦融入山林海洋日常，展現全民守護家園的信念，並結合國防產業特展呈現。",
+      "id": "c834a951898713f1",
+      "category": "taiwan",
+      "title": "總統府元旦開放參觀 逾1.5萬人入府創歷年新高",
+      "summary": "總統府於元旦舉辦開放參觀活動，吸引逾1.5萬名民眾排隊入府，創下歷年單日最高紀錄。賴清德總統除發表新年談話，並於敞廳傳送春聯與紅包，現場亦展出無人機等先進國防裝備。",
       "source": "Yahoo 奇摩新聞",
-      "url": "https://tw.news.yahoo.com/%E5%85%83%E6%97%A6%E5%8D%87%E6%97%97%E8%B3%B4%E6%B8%85%E5%BE%B7-%E9%9F%93%E5%9C%8B%E7%91%9C%E4%BA%92%E5%8B%95%E6%9B%9D%E5%85%89-%E5%8D%93%E6%A6%AE%E6%B3%B0-%E9%80%99%E6%99%82%E6%A9%9F-%E6%89%8D%E8%84%AB%E5%B8%BD-230059755.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/8c0c8b6b297846685cc91b7a965dacd46dde24c1c32b1ab3682fe7d0dd347e44/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fgotv_ctitv_com_tw_678%2Fd5d938e26d1c4d7f7fa6f92c1ad0e173.png_up.jpg",
-      "published_at": "2027-01-01T07:00:59+08:00",
+      "url": "https://tw.news.yahoo.com/%E7%B8%BD%E7%B5%B1%E5%BA%9C%E5%85%83%E6%97%A6%E5%A4%A7%E9%96%8B%E6%94%BE-%E9%80%BE15%E8%90%AC%E4%BA%BA%E5%85%A5%E5%BA%9C%E5%8F%83%E8%A7%80%E5%89%B5%E6%AD%B7%E5%B9%B4%E6%96%B0%E9%AB%98-082744246.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/3d2caf2b0794601c6e0159161e61fd8a2c35ed0a3336bc57adb72b224be4fba5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fcna.com.tw%2F1ef3aeb5f96d248935f3ed000e5446d9.jpg_up.jpg",
+      "published_at": "2027-01-01T16:27:44+08:00",
+      "rank": 2
+    },
+    {
+      "id": "ffde0f8ef6bb95d3",
+      "category": "us",
+      "title": "川普開戰伊朗惹怒民主黨 眾議員擬提彈劾案",
+      "summary": "美國民主黨眾議員肯納宣佈，將於3日新國會開議後提出彈劾川普條款，理由是川普對伊朗發動非法戰爭。民主黨領袖亦揚言將推動具約束力的終戰法案，並動用一切憲法手段遏制川普的軍事行動。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20270102000984-260408?ctrack=pc_main_recmd_p09",
+      "image_url": "https://images.chinatimes.com/newsphoto/2027-01-02/1600/20270102001016.jpg",
+      "published_at": "2027-01-02T09:46:30+08:00",
+      "rank": 1
+    },
+    {
+      "id": "8e5c763ac80654f0",
+      "category": "us",
+      "title": "紐約州AI監管法案生效 要求企業通報安全事故",
+      "summary": "紐約州《負責任AI安全與教育法案》（RAISE Act）於1日正式生效，要求大型AI模型開發商在發現關鍵安全事故後72小時內通報。此舉被視為美國州級最嚴格的AI監管措施之一，多家科技巨頭已完成註冊。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+      "published_at": "2027-01-01T19:00:01+08:00",
+      "rank": 2
+    },
+    {
+      "id": "b853315badeb6540",
+      "category": "stocks",
+      "title": "臺積電市佔率持續攀升 晶圓代工營收增額佔九成",
+      "summary": "研調機構預測，2026年第4季全球晶圓代工營收增額中，近九成由臺積電貢獻。受惠AI高效能晶片需求，臺積電先進製程產能利用率達97%，預計2027年將持續擴充產能，並透過合作夥伴強化封裝交貨能力。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://finance.ettoday.net/news/3298474",
+      "image_url": "https://cdn2.ettoday.net/images/7307/e7307064.jpg",
+      "published_at": "2027-01-02T06:22:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "019bc64cd20eacd7",
+      "category": "stocks",
+      "title": "28家上市櫃公司春節前發放股息 總額逾2400億",
+      "summary": "臺股於農曆春節封關前，共有28家上市櫃公司發放現金股息，總金額達2,489.7億元。其中臺積電發放1,815.2億元居冠，聯發科次之，法人預期股息再投入效應將為臺股注入多頭資金動能。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7251/9975453",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2026/01/14/2/34184641.jpg&s=Y&x=0&y=0&sw=1098&sh=732&exp=3600",
+      "published_at": "2027-01-02T03:23:48+08:00",
+      "rank": 2
+    },
+    {
+      "id": "488549fbde2e4642",
+      "category": "finance",
+      "title": "美晶片管制升級 陸媒：外部圍堵難擋自主突破",
+      "summary": "美國《2026年出口管制現代化法案》於2日生效，管制範圍擴大至AI算力、製造裝置及維修服務。陸媒報導指出，此舉雖增加短期供應鏈壓力，但將激發大陸自主研發動能，加速補齊半導體產業鏈短板。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20270102000996-260409?ctrack=pc_main_recmd_p08",
+      "image_url": "https://images.chinatimes.com/newsphoto/2027-01-02/1600/20270102001028.jpg",
+      "published_at": "2027-01-02T09:45:39+08:00",
+      "rank": 1
+    },
+    {
+      "id": "92d62f24cc280d2b",
+      "category": "finance",
+      "title": "碧桂園債務危機惡化 宣佈暫停支付境外債務",
+      "summary": "中國房地產商碧桂園宣佈，自2026年12月30日起暫停支付境外融資債務本金及利息。公司表示受市場深度調整及流動資金挑戰影響，目前正聘請顧問評估資本結構，並尋求境外債務的全面解決方案。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20270101/3298418.htm",
+      "image_url": "https://cdn2.ettoday.net/images/3049/e3049019.jpg",
+      "published_at": "2027-01-01T17:49:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "fa707538a9e3a26e",
+      "category": "china",
+      "title": "美簽署網聯汽車安全法案 中國商務部揚言反制",
+      "summary": "美國總統川普簽署法案，禁止中國相關聯網汽車及軟體進入美國市場。中國商務部對此表示堅決反對，批評美方泛化國家安全概念，並揚言將採取必要反制措施，以維護中國汽車產業的合法權益。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20270101/3298401.htm",
+      "image_url": "https://cdn2.ettoday.net/images/7207/e7207571.jpg",
+      "published_at": "2027-01-01T17:07:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "fe2ccd8a816eefa7",
+      "category": "china",
+      "title": "中國新就業群體規模擴大 官方研議納入社保",
+      "summary": "中國國務院常務會議指出，外送員、網約車司機等新就業群體規模持續擴大，已成為勞動力市場重要組成。官方將積極穩妥推進該群體參加社會保險，並最佳化相關政策，以保障勞動者權益。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20270101/3298404.htm",
+      "image_url": "https://cdn2.ettoday.net/images/7524/e7524196.jpg",
+      "published_at": "2027-01-01T17:16:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "69233e464a3d8269",
+      "category": "technology",
+      "title": "SpaceX發表Grok 5模型 躍居全球智慧指數第四",
+      "summary": "SpaceX正式發表新一代AI模型Grok 5，透過真實工程環境強化學習，在綜合智慧指數中躍居全球第四。該模型採用1.8兆引數架構，動用22萬顆NVIDIA GPU，僅耗時11天完成訓練。",
+      "source": "聯合新聞網",
+      "url": "https://tech.udn.com/tech/story/123153/9975447",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/01/35665511.jpg&M=1&s=Y&x=0&y=0&sw=591&sh=394&sl=W&fw=1200&exp=3600",
+      "published_at": "2027-01-02T09:17:50+08:00",
+      "rank": 1
+    },
+    {
+      "id": "8ca23c3188539407",
+      "category": "technology",
+      "title": "駭客利用AI開發惡意程式 3.5億支iPhone恐受威脅",
+      "summary": "資安研究人員警告，駭客組織正利用AI加速開發名為「d0wnp0ur」的惡意程式，專門針對iOS漏洞攻擊。全球約3.5億支未更新系統的iPhone暴露於風險中，駭客可能在無需使用者點選下竊取帳號資料。",
+      "source": "ETtoday 新聞雲",
+      "url": "https://www.ettoday.net/news/20270101/3298327.htm",
+      "image_url": "https://cdn2.ettoday.net/images/4896/e4896221.jpg",
+      "published_at": "2027-01-01T14:45:00+08:00",
+      "rank": 2
+    },
+    {
+      "id": "f1737c74d3277e97",
+      "category": "design",
+      "title": "Apple Watch Ultra續航力獲好評 但厚重感成缺點",
+      "summary": "使用者反映Apple Watch Ultra續航力顯著優於標準版，且耐用度與功能性更強，適合運動與日常使用。然而，機身較厚重導致配戴舒適度下降，睡眠時異物感明顯，且在日常動作中較易碰撞。",
+      "source": "聯合新聞網",
+      "url": "https://tech.udn.com/tech/story/123152/9955011",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/09/11/35317522.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&sl=W&fw=1200&exp=3600",
+      "published_at": "2027-01-02T09:00:00+08:00",
+      "rank": 1
+    },
+    {
+      "id": "cafd80ab885a4d91",
+      "category": "design",
+      "title": "臺中大坑2號步道修復完工 結合彩色地標營造特色",
+      "summary": "臺中大坑2號步道完成邊坡防護及木棧道修復工程後重新開放。該步道以「彩色森林」為設計主題，入口設有彩色竹管地標及休憩座椅，沿線相思木棧道蜿蜒，展現低海拔山林特有的季節色彩。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7325/9975778",
+      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35665836.jpg&M=1&s=Y&x=0&y=0&sw=375&sh=250&exp=3600",
+      "published_at": "2027-01-02T09:40:15+08:00",
       "rank": 2
     }
   ],
   "source_status": [
     {
       "source": "Yahoo 奇摩新聞",
-      "verified_candidates": 11
+      "verified_candidates": 8
     },
     {
       "source": "聯合新聞網",
-      "verified_candidates": 11
+      "verified_candidates": 14
     },
     {
       "source": "ETtoday 新聞雲",
-      "verified_candidates": 15
+      "verified_candidates": 20
     },
     {
       "source": "中時新聞網",
-      "verified_candidates": 7
+      "verified_candidates": 9
     },
     {
       "source": "CNN",
@@ -204,7 +204,7 @@
     },
     {
       "source": "CNBC",
-      "verified_candidates": 9
+      "verified_candidates": 4
     }
   ]
 }
